@@ -1,0 +1,2526 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml-stylesheet type="text/xsl" href="transform.xsl"?>
+
+<!DOCTYPE TEI SYSTEM "tei_all.dtd">
+
+<TEI xml:lang="it" xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <!-- Descrizione bibliografica del testo codificato -->
+        <fileDesc>
+            <!-- Titolo del testo codificato e informazioni sui responsabili del contenuto -->
+            <titleStmt>
+                <title>
+                    "La Rassegna Settimanale": articoli tratti da vol.8 fasc.184, vol.8 fasc.198
+                </title>
+                <respStmt>
+                    <resp>Conversione TEI P5 a cura di</resp>
+                    <name xml:id="rcol">Rebecca Colitti</name>
+                </respStmt>
+                <sponsor>Università di Pisa</sponsor>
+            </titleStmt>
+            <!-- Informazioni sulla pubblicazione del testo codificato -->
+            <publicationStmt>
+                <publisher>Università di Pisa</publisher>
+                <pubPlace>Pisa</pubPlace>
+                <date>2025</date>
+            </publicationStmt>
+            <!-- Informazioni sulla serie a cui appartiene il testo codificato -->
+            <seriesStmt>
+                <title>Edizione digitale della rivista "La Rassegna Settimanale di politica, scienze, lettere ed arti"</title>
+                <respStmt>
+                    <resp>coordinata da</resp>
+                    <name>Angelo Mario Del Grosso</name>
+                </respStmt>
+             </seriesStmt>
+            <!-- Informazioni sulla fonte primaria del testo codificato -->
+            <sourceDesc>
+                <biblStruct type="article">
+                    <analytic xml:id="art_1">
+                        <author>
+                            <name>Cestaro, Fracesco Paolo</name>
+                        </author>
+                        <title level="a">I briganti sul Matese</title>
+                        <date when="1881-07-10">10 luglio 1881</date>
+                        <textLang xml:lang="it" otherLangs="la fr">Prevalentemente italiano con espressioni dialettali</textLang>
+                    </analytic>
+                    <analytic xml:id="art_2">
+                        <author>
+                            <name>Borgognoni, Adolfo</name>
+                        </author>
+                        <title level="a">Il Fiore</title>
+                        <date when="1881-10-16">16 ottobre 1881</date>
+                        <textLang xml:lang="it" otherLangs="la fr">Prevalentemente italiano con espressioni latine</textLang>
+                    </analytic>
+                    <analytic xml:id="bibl">
+                        <title level="a">Bibliografia</title>
+                        <textLang xml:lang="it">Italiano</textLang>
+                    </analytic>
+                    <analytic xml:id="notizie">
+                        <title level="a">Notizie</title>
+                        <textLang xml:lang="it">Italiano</textLang>
+                    </analytic>
+                    
+                    <monogr>
+                    <respStmt> <!--sarà utile per l'html-->
+                        <resp>Fondata da</resp>
+                        <persName>
+                            <forename>Leopoldo</forename>
+                            <surname>Franchetti</surname>
+                        </persName>
+                        <persName>
+                            <forename>Sidney</forename>
+                            <surname>Sonnino</surname>
+                        </persName>
+                    </respStmt>
+                        <title level="j" xml:id="rasset">
+                            <title type="main">La Rassegna Settimanale</title>
+                            <title type="sub">di politica, scienze, lettere ed arti</title>
+                        </title>
+                        <textLang>Italiano</textLang>
+                        <availability status="free">
+                            <p>Consultazione libera su <ref target="https://rassegnasettimanale.animi.it/"></ref></p>
+                        </availability>
+
+                    <imprint> <!--unico elemento obbligatorio di monogr-->
+                        <pubPlace>Firenze</pubPlace>
+                        <publisher>Casa Editrice Barbèra</publisher>
+                        <date when="1881-07-10" corresp="vol8f184">10 luglio 1881</date>
+                        <date when="1881-10-16" corresp="vol8f198">16 ottobre 1881</date>
+                    </imprint>
+                        <biblScope unit="volume" xml:id="vol8f184">8</biblScope>
+                        <biblScope unit="issue" corresp="vol8f184">184</biblScope>
+                        <biblScope unit="page" corresp="vol8f184">22-23-24-25</biblScope>
+
+                        <biblScope unit="volume" xml:id="vol8f198">1</biblScope>
+                        <biblScope unit="issue" corresp="vol8f198">23</biblScope>
+                        <biblScope unit="page" corresp="vol8f198">247-248-249</biblScope>
+                    </monogr>        
+                </biblStruct>
+         </sourceDesc>         
+
+        </fileDesc>
+
+        <encodingDesc> <!--opzionale, secondo foglio di teiheader, informazioni sulla codifica fatta e le scelte fatte-->
+            <appInfo> <!--strumenti usati per la realizzazione-->
+                <application version="1.92.2" ident="vscode"> <!--almeno uno obbligatorio dentro appInfo-->
+                    <label>Visual Studio Code</label> <!--obbligatorio-->
+                    <p>Editor di testo utilizzato per la stesura e la modifica del documento</p>
+                </application>
+                <application version="17.0.12" ident="java">
+                    <label>Java Runtime Environment</label>
+                    <p>Utilizzato per eseguire la validazione XML con xerces</p>
+                </application>
+                <application version="2.12.2" ident="xerces">
+                    <label>Xerces-J</label>
+                    <p>Utilizzato per eseguire la validazione XML</p>
+                </application>
+            </appInfo>
+        </encodingDesc>  
+
+        <profileDesc>
+            <textClass>
+                <keywords>
+                    <term xml:id="tema_meridione">Questione meridionale</term>
+                    <term xml:id="tema_poverta">Condizione dei lavoratori/Povertà</term>
+                    <term xml:id="tema_brigantaggio">Brigantaggio</term>
+                    <term xml:id="tema_realismo">Realismo e Verismo</term>
+            
+                    <term xml:id="tema_anticlericalismo">Anticlericalismo e satira religiosa</term>
+                    <term xml:id="tema_filologia">Critica letteraria e Filologia</term>
+                    
+                    <term xml:id="tema_scienza">Scienze Naturali e Sismologia</term>
+                </keywords>
+            </textClass>
+        </profileDesc>  
+    </teiHeader>
+
+    <facsimile>
+        <!-- Articolo 1 -->
+        <surface xml:id="p22" start="#pb22" n="1">
+            <graphic url='1_briganti.png' width='1150px' height='1648px'/>
+            <zone ulx="71" uly="1194" lrx="572" lry="1217" xml:id="pag22_titolo" start="#art1_titolo_22"/>
+            <zone ulx="65" uly="1222" lrx="576" lry="1285" xml:id="pag22_p1" start="#p22_paragrafo1"/>
+            <zone ulx="68" uly="1286" lrx="591" lry="1577" xml:id="pag22_p2" start="#p22_paragrafo2"/>
+            <zone ulx="591" uly="81" lrx="1126" lry="550" xml:id="pag22_p3" start="#p22_paragrafo3"/>
+            <zone ulx="598" uly="552" lrx="1129" lry="797" xml:id="pag22_p4" start="#p22_paragrafo4"/>
+            <zone ulx="597" uly="799" lrx="1130" lry="1575" xml:id="pag22_p5" start="#p22_paragrafo5"/>
+        </surface>
+
+        <surface xml:id="p23" start="#pb23" n="2">
+            <graphic url='2_briganti.png' width='1120px' height='1594px' />
+            <zone ulx="27" uly="72" lrx="557" lry="144" xml:id="pag23_p1_2" start="#p23_paragrafo1"/>
+            <zone ulx="30" uly="145" lrx="563" lry="567" xml:id="pag23_p2_2" start="#p23_paragrafo2"/>
+            <zone ulx="29" uly="583" lrx="567" lry="1248" xml:id="pag23_p3_2" start="#p23_paragrafo3"/>
+            <zone ulx="35" uly="1250" lrx="570" lry="1447" xml:id="pag23_p4_2" start="#p23_paragrafo4"/>
+            <zone ulx="37" uly="1450" lrx="568" lry="1562" xml:id="pag23_p5_2" start="#p23_paragrafo5"/>
+            <zone ulx="569" uly="74" lrx="1100" lry="208" xml:id="pag23_p6_2" start="#p23_paragrafo6"/>
+            <zone ulx="572" uly="211" lrx="1099" lry="763" xml:id="pag23_p7_2" start="#p23_paragrafo7"/>
+            <zone ulx="575" uly="766" lrx="1106" lry="1471" xml:id="pag23_p8_2" start="#p23_paragrafo8"/>
+            <zone ulx="579" uly="1475" lrx="1104" lry="1567" xml:id="pag23_p9_2" start="#p23_paragrafo9"/>
+
+
+        </surface>
+        <surface xml:id="p24" start="#pb24" n="3">
+            <graphic url='3_briganti.png' width='1136px' height='1600px' />
+            <zone ulx="36" uly="62" lrx="568" lry="286" xml:id="pag24_p1_3" start="#p24_paragrafo1"/>
+            <zone ulx="43" uly="289" lrx="572" lry="1142" xml:id="pag24_p2_3" start="#p24_paragrafo2"/>
+            <zone ulx="43" uly="1143" lrx="575" lry="1567" xml:id="pag24_p3_3" start="#p24_paragrafo3"/>
+            <zone ulx="586" uly="65" lrx="1116" lry="111" xml:id="pag24_p4_3" start="#p24_paragrafo4"/>
+            <zone ulx="583" uly="123" lrx="1119" lry="632" xml:id="pag24_p5_3" start="#p24_paragrafo5"/>
+            <zone ulx="585" uly="640" lrx="1117" lry="916" xml:id="pag24_p6_3" start="#p24_paragrafo6"/>
+            <zone ulx="587" uly="918" lrx="1122" lry="1569" xml:id="pag24_p7_3" start="#p24_paragrafo7"/>
+        </surface>
+
+        <surface xml:id="p25" start="#pb25" n="4">
+            <graphic url='4_briganti.png' width='1142px' height='1608px'/>
+            <zone ulx="48" uly="69" lrx="571" lry="314" xml:id="pag25_p1_4" start="#p25_paragrafo1"/>
+            <zone ulx="45" uly="315" lrx="575" lry="343" xml:id="pag25_p2_4" start="#p25_paragrafo2"/>
+            <zone ulx="51" uly="540" lrx="576" lry="1023" xml:id="pag25_p3_4" start="#p25_paragrafo3"/>
+            <zone ulx="47" uly="1025" lrx="577" lry="1117" xml:id="pag25_p4_4" start="#p25_paragrafo4"/>
+            <zone ulx="400" uly="1091" lrx="559" lry="1112" xml:id="pag25_p5_4" start="#p25_paragrafo5"/> 
+            <zone ulx="339" uly="1091" lrx="563" lry="1120" xml:id="pag24_firma_briganti" start="#p24_firma_briganti"/>
+        </surface>
+
+        <!-- Articolo 2 -->                                         
+        <surface xml:id="p247" start="#pb247" n="5">
+            <graphic url='1_fiore.png' width='1134px' height='1606px' />
+            <zone ulx="23" uly="168" lrx="550" lry="198" xml:id="pag247_titolo" start="#p247_tit"/>
+            <zone ulx="19" uly="197" lrx="558" lry="1071" xml:id="pag247_p1" start="#p247_paragrafo1"/> 
+            <zone ulx="32" uly="1074" lrx="555" lry="1171" xml:id="pag247_p2" start="#p247_paragrafo2"/>
+            <zone ulx="26" uly="1173" lrx="556" lry="1301" xml:id="pag247_p3" start="#p247_paragrafo3"/>
+            <zone ulx="27" uly="1302" lrx="558" lry="1419" xml:id="pag247_p4" start="#p247_paragrafo4"/> 
+            <!--note a piè pagina-->
+            <zone ulx="25" uly="1435" lrx="560" lry="1565" xml:id="pag247_nota" start="#p247_nota"/>
+            <!--cambio colonna-->
+            <zone ulx="566" uly="64" lrx="1110" lry="115" xml:id="pag247_p5" start="#p247_paragrafo5"/>
+            <zone ulx="572" uly="114" lrx="1093" lry="151" xml:id="Assiuoli" start="#p247_Assiuoli"/> <!--questa zone fa riferimento a "Assiuoli..."-->
+            <zone ulx="570" uly="149" lrx="1099" lry="179" xml:id="Brunetto" start="#p247_Brunetto"/>
+            <zone ulx="574" uly="176" lrx="1084" lry="312" xml:id="Cosi_pensoso" start="#p247_Cosi_pensoso"/>
+            <zone ulx="568" uly="312" lrx="1103" lry="470" xml:id="pag247_p6" start="#p247_paragrafo6"/>
+            <zone ulx="566" uly="475" lrx="1111" lry="560" xml:id="pag247_p7" start="#p247_paragrafo7"/>
+            <zone ulx="572" uly="563" lrx="1091" lry="599" xml:id="vender_frutta" start="#p247_vender_frutta"/>
+            <zone ulx="570" uly="603" lrx="1119" lry="672" xml:id="pag247_p8" start="#p247_paragrafo8"/>
+            <zone ulx="573" uly="672" lrx="1100" lry="950" xml:id="sonetto_CXXVI" start="#p247_sonetto_CXXVI"/>
+            <zone ulx="571" uly="953" lrx="1115" lry="1082" xml:id="pag247_p9" start="#p247_paragrafo9"/>
+            <zone ulx="569" uly="1086" lrx="1102" lry="1215" xml:id="pag247_p10" start="#p247_paragrafo10"/>
+            <zone ulx="573" uly="1220" lrx="1099" lry="1245" xml:id="lunga_sofferenza" start="#p247_lunga_sofferenza"/>
+            <zone ulx="570" uly="1243" lrx="1112" lry="1521" xml:id="pag247_p11" start="#p247_paragrafo11"/>
+            <!--note a piè pagina-->
+            <zone ulx="573" uly="1536" lrx="791" lry="1560" xml:id="note_teoretto2" start="#n_teoretto2"/>
+        </surface>
+
+        <surface xml:id="p248" start="#pb248" n="6">
+            <graphic url='2_fiori.png' width='1144px' height='1670px'/>
+            <zone ulx="51" uly="74" lrx="586" lry="119" xml:id="pag248_p1_2" start="#p248_paragrafo1_2"/>
+            <zone ulx="56" uly="119" lrx="584" lry="143" xml:id="pulzelletta" start="#p248_pulzelletta"/>
+            <zone ulx="54" uly="140" lrx="585" lry="542" xml:id="pag248_p2_2" start="#p248_paragrafo2_2"/>
+            <zone ulx="49" uly="547" lrx="586" lry="700" xml:id="pag248_p3_2" start="#p248_paragrafo3_2"/>
+            <zone ulx="53" uly="706" lrx="591" lry="1086" xml:id="pag248_p4_2" start="#p248_paragrafo4_2"/>
+            <zone ulx="71" uly="1087" lrx="592" lry="1364" xml:id="pag248_sonetto" start="#p248_sonetto"/>
+            <zone ulx="58" uly="1362" lrx="594" lry="1527" xml:id="pag248_p5_2" start="#p248_paragrafo5_2"/>
+            <!--note a piè pagina-->
+            <zone ulx="58" uly="1539" lrx="590" lry="1581" xml:id="note_boncompagni" start="#n_boncompagni"/>
+            <!--cambio colonna-->
+            <zone ulx="602" uly="77" lrx="1130" lry="528" xml:id="pag248_p6_2" start="#p248_paragrafo6_2"/>
+            <zone ulx="601" uly="527" lrx="1128" lry="546" xml:id="pelle_monton" start="#p248_pelle_monton"/>
+            <zone ulx="601" uly="551" lrx="1133" lry="816" xml:id="pag248_p7_2" start="#p248_paragrafo7_2"/>
+            <zone ulx="605" uly="821" lrx="1129" lry="839" xml:id="Belin" start="#p248_Belin"/>
+            <zone ulx="604" uly="839" lrx="1134" lry="1173" xml:id="pag248_p8_2" start="#p248_paragrafo8_2"/>
+            <zone ulx="604" uly="1177" lrx="1136" lry="1515" xml:id="pag248_p9_2" start="#p248_paragrafo9_2"/>
+            <zone ulx="605" uly="1513" lrx="1134" lry="1541" xml:id="Naturam" start="#p248_Naturam"/>
+            <!--note a piè pagina-->
+            <zone ulx="606" uly="1558" lrx="1132" lry="1588" xml:id="pag248_nota2_2" start="#p248_nota2_2"/>
+        </surface>
+        
+        <surface xml:id="p249" start="#pb249" n="7">
+            <graphic url='3_fiori.png' width='1120px' height='1656px'/>
+            <zone ulx="6" uly="81" lrx="554" lry="157" xml:id="pag249_p1_3" start="#p249_paragrafo1_3"/>
+            <zone ulx="11" uly="159" lrx="555" lry="444" xml:id="Sonetto_XXXIII" start="#p249_Sonetto_XXXIII"/>
+            <zone ulx="15" uly="445" lrx="556" lry="652" xml:id="pag249_p2_3" start="#p249_paragrafo2_3"/>
+            <zone ulx="337" uly="631" lrx="529" lry="652" xml:id="pag249_firma" start="#p249_firma"/>
+        </surface>
+
+        <!-- Bibliografia -->
+        <surface xml:id="biblio1" start="#pb239" n="8">
+            <graphic url='biblioF197_1.png' width='1114px' height='1602px' />
+            <zone ulx="15" uly="880" lrx="552" lry="906" xml:id="biblio1_tit" start="#biblio1_titolo"/>
+            <zone ulx="25" uly="906" lrx="555" lry="951" xml:id="biblio1_E.Musatti" start="#biblio1_EugenioMusatti"/>
+            <zone ulx="27" uly="955" lrx="556" lry="1555" xml:id="biblio1_p1" start="#biblio1_paragrafo1"/>
+            <zone ulx="569" uly="63" lrx="1092" lry="217" xml:id="biblio1_p2" start="#biblio1_paragrafo2"/>
+            <zone ulx="567" uly="221" lrx="1092" lry="864" xml:id="biblio1_p3" start="#biblio1_paragrafo3"/>
+        </surface>
+
+        <surface xml:id="biblio2" start="#pb32" n="9">
+            <graphic url='biblio4.png' width='1118px' height='1626px'/>
+            <zone ulx="29" uly="1055" lrx="560" lry="1122" xml:id="biblio2_C.Fuchs" start="#biblio2_CarloFuchs"/>
+            <zone ulx="34" uly="1123" lrx="559" lry="1363" xml:id="biblio2_p1" start="#biblio2_paragrafo1"/>
+            <zone ulx="42" uly="1365" lrx="560" lry="1583" xml:id="biblio2_p2" start="#biblio2_paragrafo2"/>
+            <zone ulx="566" uly="113" lrx="1081" lry="461" xml:id="biblio2_p3" start="#biblio2_paragrafo3"/>
+            <zone ulx="571" uly="464" lrx="1081" lry="593" xml:id="biblio2_p4" start="#biblio2_paragrafo4"/>
+            <zone ulx="568" uly="599" lrx="1088" lry="814" xml:id="biblio2_p5" start="#biblio2_paragrafo5"/>
+            <zone ulx="567" uly="817" lrx="1089" lry="924" xml:id="biblio2_p6" start="#biblio2_paragrafo6"/>
+        </surface>
+
+        <!-- Notizie -->     
+        <surface xml:id="p32" start="#pb32" n="10">
+        <graphic url='biblio4.png' width='1126px' height='1652px'/>
+        <zone ulx="577" uly="945" lrx="1096" lry="975" xml:id="notizie_tit" start="#notizie_titolo"/>
+        <zone ulx="571" uly="974" lrx="1101" lry="1066" xml:id="notizie_1" start="#notizie_prima"/>
+        <zone ulx="938" uly="1065" lrx="1066" lry="1085" xml:id="notizie_1_firma" start="#notizie_prima_firma"/>
+        <zone ulx="572" uly="1087" lrx="1097" lry="1168" xml:id="notizie_2" start="#notizie_seconda"/>
+        <zone ulx="946" uly="1147" lrx="1065" lry="1168" xml:id="notizie_2_firma" start="#notizie_seconda_firma"/>
+        </surface>
+
+    </facsimile>
+
+    <text>
+        <body>
+            <div type="journal" org="composite">
+            <!--aricolo 1 - briganti-->
+                <div type="article" n="1" xml:lang="it" source="art_1">
+                    <pb n="1" facs="#p22" xml:id="pb22"/> 
+                    <cb n="1" xml:id="p22_c1" corresp="#pb22"/>
+                    <head xml:id="art1_titolo_22" corresp="p22_c1" facs="pag22_titolo" rend="align(center) case(allcaps)">
+                    I briganti del Matese
+                    </head>
+
+                    <p xml:id="p22_paragrafo1" facs="#pag22_p1">
+                    <lb n="1"/>Portammo ad <placeName ref="#Isernia"><settlement type="city">Isernia</settlement></placeName> il soccorso di <placeName ref="#Pisa"><settlement type="city">Pisa</settlement></placeName> : non arrivammo 
+                    <lb n="2" break="no"/>che a cose finite, l’indomani della famosa reazione. Ma re­-
+                    <lb n="3"/>stava la coda, una coda lunaa e velenosa.
+                    </p>
+
+                    <p xml:id="p22_paragrafo2" facs="#pag22_p2">
+                    <lb n="4"/>S’era in dicembre. E dopo sei o sette giorni di marcia
+                    <lb n="4.1"/>forzata in montagna, con brevi fermate e duri riposi che
+                    <lb n="5"/>lasciavano Possa più rotte che mai, appena mi reggevo in
+                    <lb n="6"/>piedi. La strada sgomitolandosi per un saliscendi intermi­-
+                    <lb n="7" break="no"/>nabile, serpe’ggiava nel fondo d’una valle, donde faceva sgo­-
+                    <lb n="8" break="no"/>mento a vederla scalare lenta e faticosa un’alta vetta, torcen­-
+                    <lb n="9" break="no"/>dosi con mille giravolte, per slanciarsi diritta, eguale, con­-
+                    <lb n="10" break="no"/>tinua; e s’allungava, s’allungava senza fine, ricacciando 
+                    <lb n="11"/>lontano miglia e miglia un mucchio di case, intravvisto, ad 
+                    <lb n="12"/>uno svolto di valle, triste e solitario sovr’un cocuzzolo. E 
+                    <lb n="13"/>andavo, sempre alla coda, rammentando con cruccio l’aria 
+                    <lb n="14"/>stanca e impacciata e il poco cortese ricambio ai sorrisi 
+                    <lb n="15"/>amorevoli, agli sguardi teneri, alle gentili premure della
+                    </p>
+
+                    <p xml:id="p22_paragrafo3" facs="#pag22_p3">  
+                    <lb n="16"/>bella e pietosa signora del maggiore, che sulla strada di
+                    <lb n="17"/> <placeName ref="#Campobasso"><settlement type="city">Campobasso</settlement></placeName> m’aveva raccolto spedato nella sua carrozza.
+                    <lb n="18"/>Vero è che mi sentivo ferito nell’orgoglio di volontario
+                    <lb n="19"/>battutosi a’ <geogName ref="#PontidellaValle"><geogFeat>Ponti</geogFeat> della <name>Valle</name></geogName>, da quel <q rend="pre(«) post(»)">povero ragazzo!</q>
+                    <lb n="20"/>onde la mi condiva ogni tanto una carezza sotto il mento, 
+                    <lb n="21"/>d’ una fioritura assai tardiva; eh’ ero uggito da’ sogghigni 
+                    <lb n="22"/>mal repressi della cameriera, arrabbiato dalle domande 
+                    <lb n="23"/>ironiche di <persName ref="#Giovannino"><forename>Giovannino</forename></persName> se andavo in carrozza a <q rend="pre(«) post(»)"> <placeName ref="#Vaticano"><settlement type="city">Roma 
+                    <lb n="24"/>santa</settlement></placeName>,</q> dietro le trincee d’ una gonnella. E andavo, ca­-
+                    <lb n="25" break="no"/>scante dal sonno e dalla stanchezza, pensando come ora
+                    <lb n="26"/>mi sarei lanciato dire e fare: avesse pur voluto, la cara si­-
+                    <lb n="27" break="no"/>gnora, pigliarmi in braccio e sballottarmi sulle ginocchia 
+                    <lb n="28"/>come un bambino. E intanto un botolo ringhioso d’aiutante 
+                    <lb n="29"/> maggiore, che m’era sempre alle calcagna, mi spingeva a 
+                    <lb n="30"/> furia di sagrati e piattonate; e quel burlone di Giovannino 
+                    <lb n="31"/> mi rimorchiava e faceva pagar caro co’ suoi motteggi il 
+                    <lb n="32"/> servigio di portarmi il fucile per lunghi tratti di strada. 
+                    <lb n="33"/> Oh lui non era mai stanco, quei <q rend="pre(«) post(»)"> signor <persName ref="#Giovannino"><forename>Giovannino</forename></persName> dalle 
+                    <lb n="34"/> Bande Rosse!</q> Così, tra un cane di giudeo che mi cacciava 
+                    <lb n="35"/> di dietro e un allegro cireneo che mi portava la croce davanti, 
+                    <lb n="36"/> avevo tutta l’aria infelice d’un Cristo al Calvario.
+                    </p>
+
+                    <p xml:id="p22_paragrafo4" facs="#pag22_p4">  
+                    <lb n="37"/> La <date when="1960-12-24">vigilia del Natale del 60</date> mi trovò affamato e inti­-
+                    <lb n="38" break="no"/> rizzito in una valle del <geogName ref="#matese"><geogFeat>Matese</geogFeat></geogName>. <seg ana="#tema_poverta"> Rosicchiavo, strascicandomi, 
+                    <lb n="39"/> un orliccio duro e nero,</seg> e in un miraggio ideale vedevo una
+                    <lb n="40"/> mensa scintillante, e attorno, in una nube di caldi vapori, ma-
+                    <lb n="41" break="no"/> ni affacendate, ganasce sbattute e facce ilari e rubiconde ;
+                    <lb n="42"/> mentre il ceppo crepitava sul focolare, la cucina mandava 
+                    <lb n="43"/> dall'uscio succhiuso un gran chiarore di fornelli sopracca- 
+                    <lb n="44" break="no"/> richi di pentole, tegami e cazzaruole che fumavano, gorgo- 
+                    <lb n="45" break="no"/> gliavano, grillavano, cantavano su tutt'i toni, e per tutta
+                    <lb n="46"/> la casa si spandeva l'odore di fritto del capirone e la fra- 
+                    <lb n="47" break="no"/> granza appetitosa delle <q rend="pre(«) post(»)">zeppole.</q>
+                    </p>
+
+                    <p xml:id="p22_paragrafo5" facs="#pag22_p5">  
+                    <lb n="48"/>Mancava poco al tramonto. La punta del campanile,
+                    <lb n="49"/>che dal mattino andava mostrandonsi ed appiattandosi
+                    <lb n="50"/>ad ogni mossa della volubile strada, sparve e non si fece
+                    <lb n="51"/>più vedere. S'era in un bacino tutto chiuso, quasi pianeg- 
+                    <lb n="52" break="no"/>giante nel mezzo e tagliato di fianco dal borro d'un tor- 
+                    <lb n="53" break="no"/>rente, su cui strapiombava una rupe, enorme, nuda, acces- 
+                    <lb n="54" break="no"/>sibile solo allo sparviere che v'aliava su in alto. La strada
+                    <lb n="55"/>rimontava il torrente. Il nero ingorgo du nubi, che stagnava
+                    <lb n="56"/>dal giorno innanzi, si sciolse; e il cielo s'abbassava come un
+                    <lb n="57"/>immenso velario sopra un anfiteatro, toccava le cime brulle
+                    <lb n="58"/>de'monti, scendeva torvo sulla valle. Il freddo era pungente.
+                    <lb n="59"/>I monti rimbalzanti dalla testa alla coda della colonna, le risa 
+                    <lb n="60"/>sgangherate e gli allegri cori a poco a poco s'erano spenti.
+                    <lb n="61"/>Il tentativo d'un'aria patriottica cadde mireramente; e le 
+                    <lb n="62"/>due o tre voci che l'avevano pigliata tropp'alto, uscirono
+                    <lb n="63"/>di tono e finirono per smettere. E s'andava zitti, pensie- 
+                    <lb n="64" break="no"/>rosi, raggricchiati, con lo sguardo a terra ; quand'ecco, in
+                    <lb n="65" break="no"/>quel silenzio, un fischio acutissimo, che come grido d'uc- 
+                    <lb n="66" break="no"/>cello selvaggio si sparse in tutta la valle. Chi è stato? Che 
+                    <lb n="67"/>è stato? La tromba sonò l'alto: tutti s'erano già fermati.
+                    <lb n="68"/>Ma, mentre si guarda con sospetto, uno grida e fa segno 
+                    <lb n="69"/>verso la rupe. Tutti si voltano; ma pochi fanno in tempo
+                    <lb n="70"/>a vedere una testa, che sportasi da una gran buca, quasi 
+                    <lb n="71"/>una finestra unica nella facciata d'una casa ciclopica, s'era
+                    <lb n="72"/> subito tirata dentro. E il fischio risonò più acuto e stril- 
+                    <lb n="73" break="no"/>lante. La guida spiegò il mistero di quel nido umano. Era 
+                    <lb n="74"/>una grotta immensa che forava la montagna da parte a 
+                    <lb n="75"/>parte, coll'entrata sul fianco opposto, dove il pendio era 
+                    <lb n="76"/>più facile : d'estate un ricovero di greggi. Bisognava stare
+                    <lb n="77"/>all'erta; e si riprese la marcia con passo più sollecito, per 
+                    <lb n="78"/>arrivare prima di notte. Ma, d'un tratto, si levò un vento 
+                    <lb n="79"/>furioso con un nevischio fitto che gelva e acceceva; e un
+                    <lb n="80"/>momento convenne fermarsi e stringersi gli uni agli altri
+                    <lb n="81"/>per resistere a quella furia che pareva ci volesse sbatac- 
+                    <lb n="82" break="no"/>chiare contro lo scoglio. Io finii d'accasciarmi. Avevo la 
+                    </p>
+                
+                <!--Cambio pagina -->
+                <pb n="2" facs="#pg23" xml:id="pb23"/> 
+                    <cb n="1" xml:id="pg23_c1"/>    
+            
+                    <p xml:id="p23_paragrafo1" facs="#pag23_p1_2">  
+                    <lb n="83"/>febbre e i piedi gonfi e sanguinanti. Mi buttai giù; e quando,
+                    <lb n="84"/>calmata la tempesta, sonò il comando di avanti, non mi
+                    <lb n="85"/>mossi.
+                    </p>
+
+                    <p xml:id="p23_paragrafo2" facs="#pag23_p2_2">  
+                    <lb n="86"/>L'aiutante che andava innanzi e indietro abbiando e
+                    <lb n="87"/>cacciando i restii, mi scôrse, mi fu sopra, e giù bestemmie
+                    <lb n="88"/>e piattonate senza misericordia. Mi misi a urlare. Lui a 
+                    <lb n="89"/>sagrare e picchiare più forte. <persName ref="#Giovannino"><forename>Giovannino</forename></persName>, che mi cercava, 
+                    <lb n="90"/>intese, vide, accorse e, afferratogli il braccio, lo tenne, ri- 
+                    <lb n="91" break="no"/>spettoso, ma fermo. L'aiutante con la mano che gli restava 
+                    <lb n="92"/>libera, gli lasciò andare un ceffone. <persName ref="#Giovannino"><forename>Giovannino</forename></persName>, perduto il
+                    <lb n="93"/>lume degli occhi, con un pugno tremendo nel petto lo gettò 
+                    <lb n="94"/>lungo disteso. Ma il caduto si rizzò di scatto, tristo, feroce, 
+                    <lb n="95"/>e schiamazzando s'avventò a <persName ref="#Giovannino"><forename>Giovannino</forename></persName> che, scansato un 
+                    <lb n="96"/>fendente, l'agguantò per le spalle, lo disarmò e, messolo 
+                    <lb n="97"/>sotto, cominciò a menare. Gli ultimi della fila corsero al ro- 
+                    <lb n="98" break="no"/>more, e a stento li divisero. Sopraggiunsero gli altri. L’aiu- 
+                    <lb n="99" break="no"/>tante, con un occhio pesto e la schiuma alla bocca, sputava 
+                    <lb n="100"/>fuoco; ma lui e gli ufficiali furono tenuti a segno da un 
+                    <lb n="101"/>brontolar sordo e minaccioso, che non c’era nessuno che 
+                    <lb n="102"/>non portasse l’onta d’una pedata o il segno d'una piattonata 
+                    <lb n="103"/>sulla pelle. Il maggiore, colla voce grossa, promise le più
+                    <lb n="104"/>gravi pene. E chi ne toccò, furon sue.
+                    </p>
+
+                    <p xml:id="p23_paragrafo3" facs="#pag23_p3_2">  
+                    <lb n="106"/>Era una stanzonaccia a terreno, con un ampio camino, 
+                    <lb n="107"/>due letti sterminati, un’immensa cassapanca, una rastrel­-
+                    <lb n="108" break="no"/>liera con le stoviglie, la solita pertica penzolante dal sof­-
+                    <lb n="109" break="no"/>fitto, che si curvava sotto il peso del lardo e delle collane 
+                    <lb n="110"/>di salsìccie, i soliti santi appiccicati alle pareti affumicate. 
+                    <lb n="111"/>Una scaletta a piuoli era appoggiata alla bodola del soppalco. 
+                    <lb n="112"/>Una porticina metteva nella stalla attigua, donde veniva 
+                    <lb n="113"/>ogni tanto un mugghio lamentevole. E riavuto da una bella 
+                    <lb n="114"/>fiammata e da una ciotola di latte caldo, non sentivo nep­-
+                    <lb n="115" break="no"/>pure gli stecchi e i bernoccoli del letto, dove non mi pa­-
+                    <lb n="116" break="no"/>reva vero di crogiolarmi, finalmente. <persName ref="#Giovannino"><forename>Giovannino</forename></persName>, osservato 
+                    <lb n="117"/>il luogo a parte a parte, come per levarne la pianta, e rimasto 
+                    <lb n="118"/>un pezzo in contemplazione innanzi alla scala, come gli pa­-
+                    <lb n="119" break="no"/>resse una gran bella invenzione, s’era poi seduto al fuoco con
+                    <lb n="120"/>quei di casa: un vecchio, dall’aria dolce, alto ed asciutto, 
+                    <lb n="121"/>o una donna sulla cinquantina, sua nuora, massiccia o ango­-
+                    <lb n="122" break="no"/>losa, che pareva tagliata lì nel sasso delle sue montagne e 
+                    <lb n="123"/>appena sbozzata; se non che la dolcezza di due occhi neri 
+                    <lb n="124"/>temperava quel ch’era in lei di troppo duro e virile, due 
+                    <lb n="125"/>occhi che mi guardavano tra curiosi e pietosi. Il marito e 
+                    <lb n="126"/>due figliuoli erano a svernare in pianura; e un terzo, che 
+                    <lb n="127"/>stava con loro, andato non so dove, s’aspettava da un mo­-
+                    <lb n="128" break="no"/>mento all’altro per <q rend="pre(«) post(»)">far la stella.</q> Il vento era cessato, e 
+                    <lb n="129"/>stando in letto vedevo, dalla finestra accanto, fioccar giù la 
+                    <lb n="130"/>neve fitta e quieta. Era spettacolo per me quasi nuovo ; e 
+                    <lb n="131"/>guardando quel nuvolo di leggiera peluria elio si sparpa­-
+                    <lb n="132" break="no"/>gliava rasente terra in un visibilio di bianche piume svo­-
+                    <lb n="133" break="no"/>lazzanti, roteanti, turbinanti, pensavo al battaglione in mar­-
+                    <lb n="134" break="no"/>cia, con quel tempo, a quell’ora, e più mi rannicchiavo e
+                    <lb n="135"/>cacciavo sotto.
+                    </p>
+                
+                    <p xml:id="p23_paragrafo4" facs="#pag23_p4_2">  
+                    <lb n="136"/>Venne la notte, nera e rigida. La donna, col viso infocato
+                    <lb n="137"/>e lo maniche rimboccate, donde scappavano duo braccia 
+                    <lb n="138"/>da atleta, s’inquietava per il ritardo del figliuolo. E il pen­-
+                    <lb n="139" break="no"/>siero de’figliuoli assenti me la.faceva venire accosto, tra 
+                    <lb n="140"/>l’una faccenda e l’altra, a rincalzarmi il coltrone, a farmi 
+                    <lb n="141"/>un mondo di domande, a palparmi la faccia con tenerezza 
+                    <lb n="142"/>accorata; alternandosi con <persName ref="#Giovannino"><forename>Giovannino</forename></persName>, che lasciava di ciar­-
+                    <lb n="143" break="no"/>lare col vecchio per tastarmi il polso con gravità burlesca
+                    <lb n="144"/>e somministrarmi una presa di <q rend="pre(«) post(»)"> poltrone.</q>
+                    </p>
+
+                    <p xml:id="p23_paragrafo5" facs="#pag23_p5_2">  
+                    <lb n="145"/>Aveva smesso di nevicare, e da uno strappo di nuvola
+                    <lb n="146"/>pioveva un bel raggio di luna. Gli ospiti, aspettando, into­-
+                    <lb n="147" break="no"/>narono il rosario. <persName ref="#Giovannino"><forename>Giovannino</forename></persName> si fece alla finestre, e col naso 
+                    <lb n="148"/>su’ vetri stette a guardare. Ma. d’un tratto, die’ un gran 
+                    <lb n="149"/>salto indietro, e nel tempo stesso un picchio tremendo scosse
+                    </p>
+
+                    <p xml:id="p23_paragrafo6" facs="#pag23_p6_2">  
+                    <lb n="150"/>la porta - I briganti! - I montanari dettero un sobbalzo,
+                    <lb n="151"/>e ricaddero in ginocchio fulminanti. Io sgusciai fuori del 
+                    <lb n="152"/>letto, e... mi trovai in soppalco, sdraiato sul fieno. In men 
+                    <lb n="153"/>che il dico,<persName ref="#Giovannino"><forename>Giovannino</forename></persName> aveva abbrancato armi e bagagli,
+                    <lb n="154"/>m'aveva cacciato su, aveva tirato la scala e chiuso la
+                    <lb n="155"/>bodoia.
+                    </p>
+
+                    <p xml:id="p23_paragrafo7" facs="#pag23_p7_2">  
+                    <lb n="156"/>S’intese un picchio più forte, e poi un pestar di piedi, 
+                    <lb n="157"/>un fracasso di fucili e un frastuono di voci. <persName ref="#Giovannino"><forename>Giovannino</forename></persName> 
+                    <lb n="158"/>s’era messo bocconi, coll'orecchio a una fessura. Io, tutto 
+                    <lb n="159"/>aggomitolato, sonavo la diana e mi tenevo il cuore che non 
+                    <lb n="160"/>scappasse. La lumi, entrando per l’abbaino, e battendoci in 
+                    <lb n="161"/>pieno, pareva volesse farci la spia. Il frastuono continuava.
+                    <lb n="162"/>Potevano essere una ventina. E in mezzo al frastuono si 
+                    <lb n="163"/>sentiva un acciottolìo di stoviglie. Facevano la stella. Passò 
+                    <lb n="164"/>un’ora d’agonia che parve un secolo. Poi si fece un gran si­-
+                    <lb n="165" break="no"/>lenzio... Quand’ccco, par di sentire un lamento. Raccapricciai. 
+                    <lb n="166"/><persName ref="#Giovannino"><forename>Giovannino</forename></persName> alzò cheto la ribalta. Me gli strisciai accanto. 
+                    <lb n="167"/>Un uomo giaceva supino, avviluppato in una coperta, colla 
+                    <lb n="168"/>testa fasciata. Gli ospiti erano scomparsi. Stemmo un pezzo 
+                    <lb n="169"/>senza fiatare; poi <persName ref="#Giovannino"><forename>Giovannino</forename></persName> mi disse una parola all’orec­-
+                    <lb n="170" break="no"/>chio... L’uomo cogli occhi bendati mugliava come un toro. 
+                    <lb n="171"/>Ci sfibbiammo le eigne de’ calzoni, lo mi cacciai tra’denti 
+                    <lb n="172"/>tanto di pugnalaecio, regalatomi da un vecchio carbonaro 
+                    <lb n="173"/>del 20, che m’aveva iniziato agli storici misteri della setta. 
+                    <lb n="174"/>Si mette giù la scala adagio; si scende adagio... addosso! 
+                    <lb n="175"/>L'uomo ode remore, leva la testa, dà un guizzo, vuol disim­-
+                    <lb n="176" break="no"/>pacciarsi, si storce, urla, dà delle stratte, s’agita come 
+                    <lb n="177"/>un gran pesce tirato in secco. Tempo perduto! In un 
+                    <lb n="178"/>lampo è accaprettato, tirato giù come un batuffolo, trasci­-
+                    <lb n="179" break="no"/>nato in un canto. Un pezzo di corda assicurò meglio la 
+                    <lb n="180"/>presa.
+                    </p>
+
+                    <p xml:id="p23_paragrafo8" facs="#pag23_p8_2">  
+                    <lb n="181"/>... <said who="#Giovannino" aloud="true" direct="true" rend="pre(«)"> Basta</said>, disse <persName ref="#Giovannino"><forename>Giovannino</forename></persName> troncando le congetture, <said who="#Giovannino" direct="true" aloud="true" rend="post(»)">ora 
+                    <lb n="182"/>lasciami andare</said>. -- <said toWhom="#Giovannino" direct="true" rend="pre(«) post(»)">Andare! dove</said>? — <said who="#Giovannino" aloud="true" direct="true" rend="pre(«) post(»)">Ad avvisare il 
+                    <lb n="183"/>maggiore. Credo che macchinino qualche colpo... E poi tor­-
+                    <lb n="184" break="no"/>neranno. Si potrebbe pigliarli in trappola.</said> — <said toWhom="#Giovannino" direct="true" rend="pre(«) post(»)"> Aspettia­-
+                    <lb n="185" break="no"/>mo a giorno.</said> — <said who="#Giovannino" direct="true" rend="pre(«) post(»)"> Oh si! bisogna prevenirli; bisogna cor­-
+                    <lb n="186" break="no"/>rere, anzi» </said>.— <said toWhom="#Giovannino" direct="true" rend="pre(«) post(»)"> Ebbene andiamo </said>. — <said who="#Giovannino" direct="true" rend="pre(«) post(»)"> Bravo! tu sei 
+                    <lb n="187"/>spedato; saresti un impaccio... Mi rincresce lasciarti; ma 
+                    <lb n="188"/>come si fa?... C’è pericolo ad andare, pericolo a restare,
+                    <lb n="189"/>maggiore forse a restare; ma io ho le gambe buone, e tocca 
+                    <lb n="190"/>a me ad andare </said>. — <said toWhom="#Giovannino" direct="true" rend="pre(«) post(»)"> E la strada</said>? — <said who="#Giovannino" direct="true" rend="pre(«) post(»)">«Mi sono informato. 
+                    <lb n="191"/>Si segue il borro, si gira la rupe... C’è la luna, non si può 
+                    <lb n="192"/>sbagliare </said>. — <said toWhom="#Giovannino" direct="true" rend="pre(«) post(»)"> E... se gl’ incontri </said>? — <said who="#Giovannino" direct="true" rend="pre(«) post(»)"> Starò all’erta... 
+                    <lb n="193"/>Infine, avvenga che vuole... Ma non perdiamo tempo. Tu 
+                    <lb n="194"/>stanga l’uscio, tien d’occhio quell’uomo. Se mai... Ma tornerò 
+                    <lb n="195"/>subito; a giorno. sarò qui co’compagni... Faremo un bel 
+                    <lb n="196"/>colpo.</said> — Ma a me il pensiero di restar solo, in quel 
+                    <lb n="197"/>luogo, a quell’ora, con quella compagnia, mi metteva i bri­-
+                    <lb n="198" break="no"/>vidi. S’impazientì, tagliò corto alle querimonie.— <said direct="true" rend="pre(«) post(»)"> Non 
+                    <lb n="199"/>dobbiamo far tagliare a pezzi il battaglione, lo capisci?</said> 
+                    <lb n="200"/>— Chinai il capo, con un nodo alla gola; egli si gettò il fucile 
+                    <lb n="201"/>ad armacollo e bruscamente si mosse. — <said direct="true" rend="pre(«) post(»)"> <persName ref="#Giovannino"><forename>Giovannino</forename></persName> !</said>
+                    <lb n="202"/>— Tornò indietro, trasse un paio di forbicine, si tagliò una 
+                    <lb n="203"/>ciocca, o ridendo come per una celia: — <said direct="true" rend="pre(«)">«Non si sa mai </said>, 
+                    <lb n="204"/>balbettò... <said direct="true" rend="post(»)">è per la mamma </said>! -- M’abbracciò, e via. La 
+                    <lb n="205"/>neve fresca gli si sgretolava sotto i piedi, e in pochi salti 
+                    <lb n="206"/>da camoscio raggiunse il torrente. Là disparve nel botro 
+                    <lb n="207"/>nero che, sotto l'immane scogliera, pareva la bocca spa­-
+                    <lb n="208" break="no"/>lancata d’una testa mostruosa. Seguii cogli occhi la sponda, 
+                    <lb n="209"/>rifacendo i passi. Ma feci appena in tempo a scorgere lassù, 
+                    <lb n="210"/>in quell’immenso candore, un punto nero che, precorrendo 
+                    <lb n="211"/>la vista, svoltava dietro lo scoglio. Allora mi gettai sul letto, 
+                    <lb n="212"/>e piansi disperatamente.
+                    </p>
+
+                    <p xml:id="p23_paragrafo9" facs="#pag23_p9_2">  
+                    <lb n="213"/>Mi riscossi ad un certo armeggìo; l’uomo cercava scio­-
+                    <lb n="214" break="no"/>gliersi. Ah brigante ! M’ha, sentito piangere, e mi crede... 
+                    <lb n="215"/>Fui preso da un’ ira bestiale. Saltai giù, e stringendo i pu- 
+                    <lb n="216" break="no"/>gni; — <said direct="true" rend="pre(«) post(»)"> Non ti muovere, per Dio',... non ti muovere, se ne </said>
+                    </p>
+
+                <!--Cambio pagina-->
+                    <pb n="3" facs="#pg24" xml:id="pb24"/> 
+                        <cb n="1" xml:id="pg24_c1"/> 
+
+                    <p xml:id="p24_paragrafo1" facs="#pag24_p1_3">  
+                    <lb n="217"/><said direct="true" rend="pre(«) post(»)">ti scanno </said>! — Osservai i nodi, strinsi più forte. E ripigliando 
+                    <lb n="218"/>l’apostrofe col tono più feroce che potevo, ma in cui tremo­-
+                    <lb n="219" break="no"/>lava ancora una nota di pianto : - <said direct="true" rend="pre(«)">Prega Dio</said>, urlai, <said direct="true" rend="post(»)">prega 
+                    <lb n="220"/>Dio, cane, che a <persName ref="#Giovannino"><forename>Giovannino</forename></persName> non succeda niete, che ti 
+                    <lb n="221"/>voglio mangiare l’anima, l’anima ti voglio mangiare </said>. — 
+                    <lb n="222"/>Il mariuolo non fiatava, faceva il- morto. Mi si rinfocolò 
+                    <lb n="223"/>l’ira. Lo scossi, e — <said direct="true" rend="pre(«) post(»)"> Grida <hi rend="italic">Viva l'Italia!</hi>... ora, subito, o 
+                    <lb n="224"/>sei morto</said>! — Lo sentii brontolare sotto la benda. — <said direct="true" rend="pre(«) post(»)"> Vi­-
+                    <lb n="225" break="no"/>le !... E fermo! Non ti muovere, sai </said>. — Stetti a guardarlo. 
+                    <lb n="226"/>Era rigido, stecchito.
+                    </p>
+
+                    <p xml:id="p24_paragrafo2" facs="#pag24_p2_3">  
+                    <lb n="227"/>Non sentivo nè stanchezza, nè timore. L'esempio di <persName ref="#Giovannino"><forename>Gio-
+                    <lb n="228" break="no"/>vannino</forename></persName> m’aveva messo un coraggio da leone. Al pericolo 
+                    <lb n="229"/>non pensavo, o come a cosa lontana od incerta. Ma avevo 
+                    <lb n="230"/>una smania da non potero star fermo. Passeggiai zoppi­-
+                    <lb n="231" break="no"/>cando, sedetti innanzi a’ tizzi semispenti e m’alzai non so 
+                    <lb n="232"/>quante volte... Bestia! Non avevo chiuso la porta. E corsi 
+                    <lb n="233"/>a staugarla ed afforzarla colla cassapanca. La finestra era 
+                    <lb n="234"/>difesa dalla ferrata. La scala era là al suo posto... Presi il 
+                    <lb n="235"/>fucile, ne alzai ed abbassai il cane ; cavai il pugnalo, lo 
+                    <lb n="236"/>brandii, ne tastai la punta. E nell’andare su e giù come un 
+                    <lb n="237"/>personaggio alfieriano, atto quinto, scena ultima, inciampai 
+                    <lb n="238"/>nell’uomo. La benda gli era scivolata giù da un occhio, e 
+                    <lb n="239"/>un tremito convulso gli scoteva la persona. Aveva sentito 
+                    <lb n="240"/>lo scatto, m’aveva visto andare concitato alla sua volta con 
+                    <lb n="241"/>quell’arnese in mano; e col capo sollevato, fremeva, barbu­-
+                    <lb n="242" break="no"/>gliava come còlto da paralisi... Sorrisi, rinfoderai l’arma. 
+                    <lb n="243"/>Ma quell'occhio che mi guardava fisso m’atterrì: un occhio 
+                    <lb n="245"/>grande e nero, con riflessi gialli da felino, che mandava lampi 
+                    <lb n="246"/>d’odio e di paura, minaccioso e supplice, terribile ed umile. 
+                    <lb n="247"/>Poi le membra immani a poco a poco si quietarono, l’oc­-
+                    <lb n="248" break="no"/>chio lentamente si richiuse, e la testa ricadde con un ge­-
+                    <lb n="249" break="no"/>mito. Allora mi sentii tutto invadere da una pietà profonda. 
+                    <lb n="250"/> <q type="thought" rend="pre(-) post(-)"> Chi sa che cos’ha! È ferito? e come?... Soffre, certo... 
+                    <lb n="251"/>Forse è un vecchio; forse è più disgraziato che scellerato... 
+                    <lb n="252"/>Non può far male ora... </q> E mi pentii d’averlo strapaz­-
+                    <lb n="253" break="no"/>zato, minacciato. <q type="thought" rend="pre(-) post(-)"> Strapazzare un vecchio che soffre, mi­-
+                    <lb n="254" break="no"/>nacciare chi non può... Bel coraggio davvero! </q> E avrei 
+                    <lb n="255"/>voluto chiedergli scusa, se non fosse parso codardia... Mancò 
+                    <lb n="256"/>poco non lo sciogliessi... <q type="thought" rend="pre(-) post(-)"> Ma è poi un brigante? E se 
+                    <lb n="257"/>fosse un povero ricattato che hanno trascinato qui...? </q>
+                    <lb n="258" break="no"/>Osservai il giacente, per argomentare qualcosa dalle forme:
+                    <lb n="259"/>interrogarlo non osavo, scoprirgli il viso mi faceva ribrez­-
+                    <lb n="260"/>zo. Ma era tutto avviluppato: un bambolone, un terribile
+                    <lb n="261"/>bambolone fasciato, Stetti in un’angustia grande. Ma infine
+                    <lb n="262"/>m’acchetai: avrebbe parlato, parlerebbe... Oh ! un brigante,
+                    <lb n="263"/>senz’altro. Poi vedendolo lì immobile, dubitai non fosse
+                    <lb n="264"/>morto, certo in conseguenza degli strapazzi... Me gli chinai 
+                    <lb n="265"/>sopra. Ausava come un mantice.
+                    </p>
+
+                    <p xml:id="p24_paragrafo3" facs="#pag24_p3_3">  
+                    <lb n="266"/>Poteva essere la mezzanotte. Cominciai a sentir freddo.
+                    <lb n="267"/>E allora la'solitudine orrenda, quella più orrenda compa­-
+                    <lb n="268" break="no"/>gnia, il timore che <persName ref="#Giovannino"><forename>Giovannino</forename></persName> non si smarrisse nella nebbia
+                    <lb n="269"/>folta che s’era levata, il pensiero d’un pericolo elio ornai
+                    <lb n="270"/>mi si affacciava grave e imminente, tutto quello che avevo
+                    <lb n="271"/>sentito della ferocia di quelle belve, e come non bastasse
+                    <lb n="272"/>una realtà punto lieta, la fantasia che levava la mano come
+                    <lb n="273"/>un cavallo ombroso; tutto queste cose insieme finirono per
+                    <lb n="274"/>mettermi un’uggia, un orrore, che l’amor proprio voleva
+                    <lb n="275"/>attribuir tutto al freddo. Sbraciai il fuoco, ravvivai i tizzi,
+                    <lb n="276"/>e col calore mi tornò infatti un po’d’animo. Accesi un si­-
+                    <lb n="277" break="no"/>garo, e in fondo al tragico d’una situazione da rimetterci
+                    <lb n="278"/>la pelle cercai di pregustare l’epico di quando se n’è fuori,
+                    <lb n="279"/>e la pelle non ci si è rimessa. Ma... che cos’era lo scric­-
+                    <lb n="280" break="no"/>chiolìo continuato che veniva dalla stalla ?... Stetti in orec­-
+                    <lb n="281" break="no"/>chio... Era un romor secco come di legno che si schianti
+                    <lb n="282"/>sotto uno sforzo lento e poderoso. E pensare che i briganti
+                    <lb n="283"/>forzassero la porta, e infilare,in preda al panico la scala, 
+                    <lb n="284"/>fu tutt’uno. Ma uno scoppio più forte, seguito da una voce
+                    </p>
+
+                    <p xml:id="p24_paragrafo4" facs="#pag24_p4_3">  
+                    <lb n="285"/>angosciosa che gridava <said direct="true" rend="pre(«) post(»)">tata! tata!</said> m'inchiodò sur un piuo- 
+                    <lb n="286" break="no"/>lo a mezz'aria...
+                    </p>
+
+                    <p xml:id="p24_paragrafo5" facs="#pag24_p5_3">  
+                    <lb n="287"/>... Al riflesso d’un enorme braciere, in cui stridevano con­-
+                    <lb n="288" break="no"/>torcendosi i brani vivi e palpitanti, si vedeva, in mezzo a 
+                    <lb n="289"/>un disperato dimenare di braccia, il lampo sinistro delle 
+                    <lb n="290"/>coltella e degli occhi ferini sulle nude membra che si divin­-
+                    <lb n="291" break="no"/>colavano sotto la stretta assassina. Un murmure d’infinite fon­-
+                    <lb n="292" break="no"/>tanelle confluiva in un ruscello di sangue che colava giù lento, 
+                    <lb n="293"/>gorgogliando... Lo sentivo scorrer caldo tra’ piedi... E facevo 
+                    <lb n="294"/>sforzi supremi per liberarmi... Ma avevo un bel puntare 
+                    <lb n="295"/>co’piedi che scivolavano sulla pietra lubrica, e addentarlo 
+                    <lb n="296"/>rabbiosamente in viso il manigoldo, e strappargli a ciocche 
+                    <lb n="297"/>i capelli dietro la nuca. Il manigoldo m’aveva attanagliato 
+                    <lb n="298"/>per di sotto alle ascelle, e contratto in arco, co’denti inchio­-
+                    <lb n="299" break="no"/>dati, ringhiando orribilmente, mi trascinava verso il pre­-
+                    <lb n="300" break="no"/>cipizio. Ma, nel levarmi di peso, sdrucciolò, cademmo in
+                    <lb n="301"/>fascio; e stretti, incollati l’uno all’altro,ci voltolammo sguaz­-
+                    <lb n="302" break="no"/>zando nel rivo sanguigno che, rigonfiando d'un subito, ci 
+                    <lb n="303"/>travolse sull’orlo dell’abisso... Ero perduto. Aggrappato coi 
+                    <lb n="304"/>piedi allo spigolo della roccia, mi spenzolavo con tutto il 
+                    <lb n="305"/>corpo sopra un’altezza vertiginosa: giù in fondo, nel botro 
+                    <lb n="306"/>onfio e mugghiante, frotte di lupi saltavano colle canne 
+                    <lb n="307"/>spalancate sotto la cascata di sangue... E caddi, caddi, len­-
+                    <lb n="308" break="no"/>tamente, lungamente, in un dormiveglia torbido e alfanuoso...
+                    </p>
+
+                    <p xml:id="p24_paragrafo6" facs="#pag24_p6_3">  
+                    <lb n="309"/>I canti del pollaio e il freddo più acuto annunziavano 
+                    <lb n="310"/>l’alba. Gli ospiti l’avevano sentita anch’essi la fucilata lon­-
+                    <lb n="311" break="no"/>tana. Il vecchio, ricuperati i sensi, a’era levato. La donna 
+                    <lb n="312"/>badava a mutare le pezzette inzuppate nell’acqua diaccia 
+                    <lb n="313"/>sulla testa del figliuolo. I disgraziati stavano in un’ansietà
+                    <lb n="314"/>mortale : non sapevano a qual partito appigliarsi. Cercai 
+                    <lb n="315"/>di rincorarli: a momenti giungevano i compagni, e i bri­-
+                    <lb n="316" break="no"/>ganti erano spacciati. Il vecchio crollava il capo, si tor­-
+                    <lb n="317" break="no"/>ceva lo mani, si disperava. La donna, tra un baguuolo o 
+                    <lb n="318"/>l’ altro, apostrofava energicamente i santi incollati al muro. 
+                    <lb n="319"/>Già, nò io ero tranquillo. Me la sentivo ancora rimbombar
+                    <lb n="320"/>cupa la fucilata negli orecchi.
+                    </p>
+
+                    <p xml:id="p24_paragrafo7" facs="#pag24_p7_3">  
+                    <lb n="321"/>Quand’ecco un’altra fucilata ci fece sobbalzare; e poi un’al­-
+                    <lb n="322" break="no"/>tra, e poi un’altra: un vivo fuoco di fila, ripercosso e cen­-
+                    <lb n="323" break="no"/>tuplicato dagli echi della valle. Corsi alla finestra. Una 
+                    <lb n="324"/>cortina di bianchi vapori ondeggiava all’orizzonte, togliendo 
+                    <lb n="325"/>la vista de’mouti. E lo strepito delle fucilate rpesseggiava, 
+                    <lb n="326"/>rinforzava, s’avvicinava. Il vecchio tremava tutto; la donna 
+                    <lb n="327"/>andava co’ pugni sul viso a’suoi santi. Ma, in un tratto, i
+                    <lb n="328"/>colpi cessarono. Che cos'era successo?... Stetti in un'attesa 
+                    <lb n="329"/>lunga e angosciosa, <gap reason="illegible" quantity="1" unit="word"/>guzzando la vista... Oh! qualcosa si 
+                    <lb n="330"/>muoveva fuor della nebbia, qualcosa come gente che venisse 
+                    <lb n="331"/>giù di gran corsa. Ma prima che potessi distinguer nulla,
+                    <lb n="332"/>la visione disparve. La luce cenerina dell'alba pioveva lenta 
+                    <lb n="333"/>ed uguale nella valle. Gli occhi correvano, ora, e ricorre- 
+                    <lb n="334" break="no"/>vano lungo la nebbia folta e serrata che stagnava sul tor- 
+                    <lb n="335" break="no"/>rente. Un uomo ne uscì fuori, a due o tre tiri dalla casa.
+                    <lb n="336"/>Dieci o dodici lo seguirono. E stretti insieme, le armi in 
+                    <lb n="337"/>pugno, gettarono uno sguardo innanzi, e via a rompicollo. 
+                    <lb n="338"/>Ma il cuore mi balzò dalla gioia. Una schiera più nume- 
+                    <lb n="339" break="no"/>rosa li incalzava alle spalle. Era una corsa sfrenata. Ave- 
+                    <lb n="340" break="no"/>vano superato il balzo, e spicciolandosi, stringendosi, van- 
+                    <lb n="341" break="no"/>taggiandosi or gli uni or gli altri, inciampavano, sci- 
+                    <lb n="342" break="no"/>volavano sul terrono scabro, sassoso, indurato dal gelo
+                    <lb n="343"/>e sdrucciolevole ; tombolavano, battevano col capo indie- 
+                    <lb n="344" break="no"/>tro, si rizzavano a furia, e via a corse e rovescioni. I 
+                    <lb n="345"/>fuggenti avevano preso il largo, per stancare i nemici e
+                    <lb n="346"/>guadagnare i monti; e già li superavano di buon tratto. 
+                    <lb n="347" />Ma dovettero dar volta. Una schiera più numerosa era ap- 
+                    <lb n="348" break="no"/>parsa sugli alti pendii della valle; e sciogliendosi in ca- 
+                    <lb n="349" break="no"/>tena, con un capo si annodava alla prima, li veniva accer-
+                    </p> 
+
+                <!--Cambio pagina-->
+                    <pb n="4" facs="#pg25" xml:id="pb25"/> 
+                        <cb n="4" xml:id="pg25_c1"/> 
+
+                    <p xml:id="p25_paragrafo1" facs="#pag25_p1_4">  
+                    <lb n="350"/>chiando coll’altro. Quel pugno di disperati si diresse alla 
+                    <lb n="351"/>volta dolla casa, verso l’unico passo libero... Ebbi un’ispi­-
+                    <lb n="352" break="no"/>razione. Avevo lì un mezzo arsenale. Non bisognava farli 
+                    <lb n="353"/>scappare... S’avvicinavano. Quando’gli ebbi più che a tiro, 
+                    <lb n="354"/>sparai. Ristettero un istante, guardarono, ripresero la fuga. 
+                    <lb n="356"/>Ma uno, restato indietro, barcollò, cadde. Tirai al mucchio 
+                    <lb n="357"/>altre due volto di fila. Si fermarono sgomenti: un altro era 
+                    <lb n="358"/>caduto. E pazzi dal terrore fecero un’ultima corsa. Ma gli 
+                    <lb n="359"/>estremi capi già si toccavano: la catena era stretta. Seguì 
+                    <lb n="360"/>una zuffa breve, atroce. Poco dopo i volontari irrompevano 
+                    <lb n="361"/>nella casa pallidi, ansanti, sanguinosi.
+                    </p>
+
+                    <p xml:id="p25_paragrafo2" facs="#pag25_p2_4">  
+                    <lb n="362"/> <said direct="true" rend="pre(«) post(»)"> <persName ref="#Giovannino"><forename>Giovannino</forename></persName> ! <persName ref="#Giovannino"><forename>Giovannino</forename></persName> ! Dov’è <persName ref="#Giovannino"><forename>Giovannino</forename></persName> ?.... </said>
+                    </p>
+
+                    <p xml:id="p25_paragrafo3" facs="#pag25_p3_4">  
+                    <lb n="363"/>.... Ad un tratto la gola buia s’aprì in un’onda di luce 
+                    <lb n="364"/>a vista del villaggio. Larghe pozze di sangue macchiavano 
+                    <lb n="365"/>il candore smagliante della neve ; e i cadaveri sparsi sul 
+                    <lb n="366"/>pendio mettevano una nota lugubre nell'esultanza della 
+                    <lb n="367"/>valle, sfolgorata dal sole e ripetente con cento echi il suono 
+                    <lb n="368"/>festivo dell’unica campanella che, dibattendosi con allegra 
+                    <lb n="369"/>furia nella torretta mezzo cadente, annunziava un gaudio 
+                    <lb n="370"/>grande, il regno della fraternità e della pace...
+                    </p>
+
+                    <p xml:id="p25_paragrafo4" facs="#pag25_p4_4">  
+                    <lb n="371"/>Il battaglione, disposto in quadrato sulla piazzetta, ascol­- 
+                    <lb n="372" break="no"/>tava con una gran commozione il maggiore che, pallido, 
+                    <lb n="373"/>ritto, parlava con’voce soffocata: — Gloria a’ caduti per la 
+                    <lb n="374"/>patria, per la legge, per il dovere. Gloria a’ caduti colla 
+                    <lb n="375"/>fede ingenua del martire, col cuore semplice dell’eroe, e 
+                    <lb n="376"/>senza neppur la speranza che il loro nomo di oscuri gre­-
+                    <lb n="377" break="no"/>gari sopravviva alla breve memoria de’ loro compagni 
+                    <lb n="378"/>d’armi. — La campanella, mutato metro, gettava all’aria 
+                    <lb n="379"/>suoni strazianti come singhiozzi. E tutta la vallo singhioz­-
+                    <lb n="380" break="no"/>zava. Di su’ gradini dolla chiesuola, in mezzo al lamento 
+                    <lb n="381"/>de’ feriti, io guardavo nel centro del quadrato. <persName ref="#Giovannino"><forename>Giovannino</forename></persName> 
+                    <lb n="382"/>era là. Era disteso sopra un letto di rami d’alloro, e aveva 
+                    <lb n="383"/>quel suo eterno sorriso della celia sulla faccia bianca. Avevo 
+                    <lb n="384"/>il cuore stretto, e gli occhi asciutti. Ma quando nell’addio 
+                    <lb n="385"/>del maggiore sentii nominare la madre, e mi ricordai della 
+                    <lb n="386"/>ciocca, proruppi in uno scoppio di pianto ; a cui rispose 
+                    <lb n="387"/>uno scoppio di latrati. Tutti si voltarono. Era l’aiutante. 
+                    <lb n="388"/>Il petto coperto d’una fila di medaglie elio non gli avevo 
+                    <lb n="389"/>mai visto, ferocemente ritto, contorceva orribilmente il viso 
+                    <lb n="390"/>per trattenere l’onda prepotente del singulto canino, e rin­-
+                    <lb n="391" break="no"/>goiare le lagrime che gli colavano giù per le guance nere, 
+                    <lb n="392"/>bruciate, solcate di cicatrici.
+                    </p>
+                    
+                    <p xml:id="p25_paragrafo5" facs="#pag25_p5_4">  
+                    <lb n="393"/>...Al terzo squillo, l’aiutante colla voce rauca urlò: <said direct="true" rend="pre(«) post(»)"> fuo­-
+                    <lb n="394" break="no"/>co!</said> Le bocche de’ fucili fiammeggiarono, e una scarica 
+                    <lb n="395"/>fragorosa ridestò gli echi della valle che s’immergeva len­-
+                    <lb n="396" break="no"/>tamente nell’ombra della sera.
+                    </p>
+                    
+                    <closer xml:id="p24_firma_briganti" facs="#pag24_firma_briganti">
+                        <signed rend="align(right) case(allcaps)">
+                            <persName ref="#Francesco"><forename><choice><abbr>F. P.</abbr><expan>Francesco Paolo</expan></choice></forename> <surname>Cestaro</surname></persName>
+                        </signed>
+                    </closer>           
+                </div>
+            </div>
+            <!-- Articolo 2  - IL FIORE -->
+            <div type="article" n="2" xml:lang="it" source="#art_2">
+
+                <pb n="1" facs="#p247" xml:id="pb247" />  
+                <cb xml:id="c1_p247" n="1" corresp="#pb247"/>
+                    <head  xml:id="p247_tit" facs="#pag247_titolo" corresp="#c1_p175" rend="align(center) case(allcaps)">
+                        <lb />IL FIORE. *
+                    </head>
+
+                    <p  xml:id="p247_paragrafo1" facs="#p247_p1">  
+                    <lb n="1"/>Il <quote xml:lang="la" rend="italic">quidquid sub terra est in apricum proferet aetas</quote> ha avuto
+                    <lb n="2"/> a questa volta una nuova conferma e molto bellae fortunata,
+                    <lb n="3"/>così per la storia come pel patrimonio effettivo dell’antica
+                    <lb n="4"/> poesia italiana. Il lioman de la Uose dal quale attinse o ispi-
+                    <lb n="6" break="no"/>razioni e caratteri d’arte più. d'uno de’nostri rimatori vecchi,
+                    <lb n="7"/>esce quasi d’improvviso, oggi, rivestito di forme italiane da
+                    <lb n="8"/>un antico anonimo, in un’ampia corona di ben <num type="cardinal" value="232">232 sonetti</num>
+                    <lb n="9"/>degni di moltissima considerazione, per più d’un riguardo.
+                    <lb n="10"/>Di questi sonetti diedo già notizia, o anche un saggio, il
+                    <lb n="11"/> <persName ref="#Monaci"><roleName>prof.</roleName> <surname>Monaci</surname></persName> nel <title ref="#GiornaleFilologia">Giornale di Filologia romanza</title> sin dal <num type="cardinal" value="1978">1878</num> :
+                    <lb n="12"/>ora il <persName ref="#castets"><roleName type="honorific">signor</roleName> <forename>Ferdinando</forename> <surname>Castets</surname></persName> professore nella Facoltà
+                    <lb n="13"/>di lettere a <placeName ref="#montpellier"><settlement type="city">Montpellier</settlement></placeName> ci dà il testo per intero, insieme
+                    <lb n="14"/>a un facsimile, a un’introduzione e a noto, con collaborazione
+                    <lb n="15"/>per queste dei <persName ref="#Monaci"><surname>Monaci</surname></persName> e del D’<persName ref="#Ancona"><surname>Ancona</surname></persName>, il quale dalle poche 
+                    <lb n="16"/>indicazioni che del manoscritto italiano dà il Catalogue gé-
+                    <lb n="17" break="no"/>néral des Départements, aveva già, primo, felicemente con-
+                    <lb n="18" break="no"/>getturato di che si trattava. Questa specie di poema che
+                    <lb n="19"/>al <persName ref="#castets"><roleName type="honorific">signor</roleName><surname>Castets</surname></persName> è piaciuto, a buon dritto, intitolare II Fiore,
+                    <lb n="20"/>considerato che in esso si parla sempre d’un fiore e non pro-
+                    <lb n="21" break="no"/> priamente della rosa, non è una vera traduzione del romanzo
+                    <lb n="22"/>che da quella piglia nome: esso è più che altro un rifaci-
+                    <lb n="23" break="no"/> mento dove non mancano tratti originali e dove il poeta
+                    <lb n="24"/>italiano, sfrondando il testo di tutto l’apparato storico, mi-
+                    <lb n="25" break="no"/> tologico e filosofico, tradusse e riassunse, non serbando
+                    <lb n="26"/>sempre l’ordine dell’originale, la parte più spiccante e sa-
+                    <lb n="27" break="no"/>porita dei libro, i dialoghi e i discorsi, il dramma è la sa
+                    <lb n="28" break="no"/>tira. Osserva, e parmi giustamente, il <persName ref="#castets"><surname>Castets</surname></persName> che la por-
+                    <lb n="29" break="no"/>zione più accurata, più accarezzata del poema italiano è
+                    <lb n="30"/>quella che spetta a Falseribiante, in altre parole quella lunga
+                    <lb n="31"/>e amara requisitoria contro <seg ana="#tema_anticlericalismo">l’ipocrisia e i frati</seg>. È un tratto
+                    <lb n="32"/>del carattere italiano. Gl’italiani avendo avuto sino ab antico
+                    <lb n="33"/>i frati tra’piedi, li hanno sempre messi spietatamente in can-
+                    <lb n="34" break="no"/>zone. Forse questa parte del poema non conforì poco a farne
+                    <lb n="35"/>perdere la memoria: forse i frati e i loro benevoli persegui-
+                    <lb n="36" break="no"/>tarono questo, come fecero d’altri libri nemici, distruggendone
+                    <lb n="37"/>quanti esemplari capitavan loro sotto lo mani. Ma, può be-
+                    <lb n="38" break="no"/>nissimo anche essersi dato il caso che del <title ref="#Fiore">Il Fiore</title> non fosse
+                    <lb n="39"/>fatto in origine che una o poche copie, come pure talvolta si
+                    <lb n="40"/>costumava: <persName ref="#brunettolatini"><forename>Brunetto</forename> <surname>Latini</surname></persName> ciò narra di alcuno cose sue:
+                    </p> 
+
+                <p xml:id="p247_paragrafo2" facs="#pag247_p2">
+                    <lb n="41"/>   . . . i’ho già trovato
+                    <lb n="42"/> In prosa o in rimato
+                    <lb n="43"/> Coso di granilo affatto
+                    <lb n="44"/> E poi per gran et g retto
+                    <lb n="45"/>  L’ho date a caro amico. **
+                </p> 
+
+                <p xml:id="p247_paragrafo3" facs="#pag247_p3">  
+                    <lb n="46"/>Anche <persName ref="#barberino"><forename>Francesco</forename> <nameLink>da</nameLink> <surname>Barberino</surname></persName> si proponeva di dare del
+                    <lb n="47"/>suo <title ref="#Reggimento">Reggimento</title> esemplo a poca gente; *** o così dovè fare in
+                    <lb n="48"/>effetto, tanto che al tempo dell’<persName ref="#Ubaldini"><surname>Ubaldini</surname></persName> quel libro si repu-
+                    <lb n="49" break="no"/>tava perduto. Se così praticò pel <title ref="#Fiore">Il Fiore</title> l’ autor suo, tanto
+                    <lb n="50"/>più dovremmo rallegrarci e ringraziar la fortuna che ce n’ha
+                    <lb n="51"/>serbato uno de’pochi esemplari se non forse il solo.
+                </p> 
+
+                <p xml:id="p247_paragrafo4" facs="#pag247_p4" >  
+                    <lb n="52"/>Chi sia l’autore di questo rifacimento non si sa e pro-
+                    <lb n="53" break="no"/>babilmente non si saprà mai: non dà tuttavia di cozzo
+                    <lb n="54"/>contro il verosimile il pensare ch’esso sia l’opera d’un qualc-
+                    <lb n="55" break="no"/>he scolare, di medicina o di legge, in <placeName ref="#montpellier"><settlement type="city">Montpellier</settlement></placeName>, o forse
+                    <lb n="56"/>anche di qualche mercante avente ivi dimora. La menzione
+                </p> 
+
+                <ab xml:id="p247_nota" facs="#pag247_nota">
+                    <note xml:id="note_fiore" place="foot">* Il <title ref="#Fiore">Il Fiore</title> poème italien du XIII siècle, on CCXXXII sonnets, imitò du lioman de la Uose par Dciuntiì ; texto inédit publié avec fac-similé, introduction et notes par Ferdinand Castets. — Paris, Maisonneuve et C,. 1881.</note>
+                    <note xml:id="note_teoretto"  place="foot">** Tesoretto, Cap. I.</note>
+                    <note xml:id="note_reggimento" place="foot"> *** Del reggimento etc. Par. XX.</note>
+                </ab>
+       
+            <!--CAMBIO COLONNA-->        
+                <cb xml:id="c2_248" n="2" corresp="#pb248"/>  
+
+                <p xml:id="p247_paragrafo5" facs="#pag247_p5" >  
+                <lb n="57"/>di <placeName ref="#montpellier"><settlement type="city">Montpellier</settlement></placeName> non è infrequento negli antichi autori toscani.
+                <lb n="58"/><persName ref="#CenedallaChitarra"><forename>Cene</forename> <nameLink>dalla</nameLink> <surname>Chitarra</surname></persName> dava alla sua brigata, in settembre,
+
+                <lg type="couplet" xml:id="p247_Assiuoli" facs="#Assiuoli"> 
+                    <l n="59">Assiuoli, barbagianni, alocchi tanti</l>
+                    <l n="60">Quanti ne »on ili qui a Monpesliuri. </l>
+                </lg>
+
+                <lb n="60.1" xml:id="p247_Brunetto" facs="#Brunetto"/> <persName ref="#brunettolatini"><forename>Brunetto</forename></persName> dico d’essorsi in quella città confessato :
+
+                <lg type="stanza" xml:id="p247_cosi_pensoso" facs="#Cosi_pensoso">
+                    <l n="61">Cosi tutto pensoso,</l>
+                    <l n="62">Un giorno di nascoso</l>
+                    <l n="63">Entrai in Monposliori</l>
+                    <l n="64">E con questi pensiori</l>
+                    <l n="65">Me u’audai alti frati</l>
+                    <l n="66">E tutti i miei peccati</l>
+                    <l n="67">Contai di motto in motto. *</l>
+                </lg>  
+                </p> 
+
+                <p xml:id="p247_paragrafo6" facs="#pag247_p6" >  
+                    <lb n="68"/>Non voglio con questo diro che si debba giurare che il
+                    <lb n="69"/><title ref="#Fiore">Il Fiore</title> fu scritto in <placeName ref="#montpellier"><settlement type="city">Montpellier</settlement></placeName> o nelle vicinanze, ma sola-
+                    <lb n="70" break="no"/>mente che ciò è probabile: è, a ogni modo, probabile, volendo
+                    <lb n="71"/>allargarsi, ch’esso sia stato composto in <placeName ref="#fr">Francia</placeName> e non ne
+                    <lb n="72"/>sia mai uscito. Corto se il manoscritto avesse viaggiato in
+                    <lb n="73"/> <placeName ref="#It"><settlement type="country">Italia</settlement></placeName>, sarebbe tanto più strano che nessuno qui da noi ne
+                    <lb n="74"/>avesse avuto mai notizia
+                </p> 
+
+                <p xml:id="p247_paragrafo7" facs="#pag247_p7" >  
+                    <lb n="75"/>Ho detto, pienamente d’accordo in ciò col <persName ref="#castets"><surname>Castets</surname></persName>, to-
+                    <lb n="76" break="no"/>scano il poeta del <title ref="#Fiore">Il Fiore</title>. La cosa riesce chiara e direi evi-
+                    <lb n="77" break="no"/>dente, oltre che da certe particolarità linguistiche e da pa-
+                    <lb n="78" break="no"/>recchi proverbi in tutto toscani che VA. usa, esempio:
+
+                    <lg type="couplet" xml:id="p247_vender_frutta" facs="#vender_frutta">
+                        <l n="79">Voler insegnar vender frutta a trecca (Son. CVII)</l>
+                        <l n="80">Che se ti dona <placeName ref="#lucca"><settlement type="city">Lucca</settlement></placeName>, dagli</l>
+                    </lg>
+                </p>
+
+                <p xml:id="p247_paragrafo8" facs="#pag247_p8">
+                    <lb n="81"/>oltre che dal buon sapore e dalla spigliatezza dello stile’, rie-
+                    <lb n="82" break="no"/>sce, dico, molto chiaro anche da qualche cenno storico come
+                    <lb n="83"/>questo. Il sonetto <num value="126">CXXVI</num> mette in bocca di Falsenbiaute;
+                </p>    
+
+                <p>
+                    <lg type="sonnet" xml:id="p247_sonetto_CXXVI" facs="#sonetto_CXXVI">
+                    <l n="84">Quo’ che non pensa d'aver l’armaJuro </l>
+                    <l n="85">Ch’i’ v’ ho contato, ovver preziosi vini,</l>
+                    <l n="86">Ovvor di ho’ sacchetti di fiorini,</l>
+                    <l n="87">Lo mie sentenze lor fleti troppo dure.</l>
+                    <l n="88">Nè non si fidi già in Escritturo,</l>
+                    <l n="89">Clio succiali cito co’ miei mastri divini,</l>
+                    <l n="90">l’ proverò died o’ son pateriui</l>
+                    <l n="91">E laro lor sentir lo gran calura.</l>
+                    <l n="92">Od i’ farò alinoli elio fidi murati,</l>
+                    <l n="93">O darò lor sì duro penitenze,</l>
+                    <l n="94">Clio me’ lor fora elio non fogser nati.</l>
+                    <l n="95">A Prato ed a Arezzo o a Firenze</l>
+                    <l n="96">N’ ho io distrutti molti o iscacciati.</l>
+                    <l n="97">Dolente è que’ elio cado a mio seutenze</l>
+                    </lg>
+                </p> 
+
+                <p xml:id="p247_paragrafo9" facs="#pag247_p9" >  
+                    <lb n="98"/>Oso dire chela toscanità di questi versi la vedrebbe un
+                    <lb n="99"/>cieco: ma l'uscita dell’ultimo terzetto cho manca, come del
+                    <lb n="100"/>resto è facile immaginare nell’originale di <persName ref="#Jmeung"><forename>Jehan</forename> <nameLink>de</nameLink> <surname>Meung</surname></persName>, e
+                    <lb n="101"/>l’autore mette di suo, dà un’ultima e vigorosa prova ; se pur
+                    <lb n="102"/>qui fosse bisogno di prove, che, come ho detto, non parmi
+                    <lb n="103"/>ci sia
+                </p> 
+   
+                <p xml:id="p247_paragrafo10" facs="#pag247_p10" >  
+                    <lb n="104"/>Che poi il poeta del <title ref="#Fiore">Il Fiore</title> avesse per lo meno nome
+                    <lb n="105"/>Durante questo non paro si possa concedere al <persName ref="#castets"><surname>Castets</surname></persName>. In
+                    <lb n="106"/>duo sonetti ricorre, è vero, un tal nome, ma sembra sen-
+                    <lb n="107" break="no"/>z’altro il nome allegorico del protagonista, dal durarla, dallo
+                    <lb n="108" break="no"/>sture alla dura ch’egli appunto fa nel poema; fermo nel-
+                    <lb n="109" break="no"/>l'amoroso e filosofico pensiero
+                
+                <lg type="verse" xml:id="p247_lunga_sofferenza" facs="#lunga_sofferenza">    
+                    <l n="110">Che tutto vinco lunga sofforeuza. </l>
+                </lg>
+                </p>
+
+                <p xml:id="p247_paragrafo11" facs="#pag247_p11" >  
+                    <lb n="111"/>L’editore del poema, inchinando a credere il Durante
+                    <lb n="112"/>nome proprio o vero del traduttore italiano, porta prima
+                    <lb n="113"/>il pensiero sovra <persName ref="#durantegiovanni"> ser <surname>Durante</surname></persName> da <placeName ref="#sanminiato">San Miniato</placeName>, circa il quale <!--ser durante + san miniato-->
+                    <lb n="114"/>gli è fòrza tuttavia riconoscere cho il poco che resta di lui si
+                    <lb n="115"/>differenzia troppo per lingua e per stile dai sonetti del <title ref="#Fiore">Il Fiore</title>.
+                    <lb n="116"/>Poi, tenendo conto dell’opinione che vede nel nome <persName ref="#dante"><forename>Dante</forename></persName>
+                    <lb n="117"/>un’accorciatura di <persName ref="#durantegiovanni"> <surname>Durante</surname> </persName> (opinione ch’io credo poco so- 
+                    <lb n="118" break="no"/>stenibile, del resto) si spingerebbe quasi a portare i suoi
+                    <lb n="119"/>sospetti su <persName ref="#dante"><forename>Dante</forename> <surname>Alighieri</surname></persName>: poi li porta un po’più su <persName ref="#dante"> <forename>Dante</forename></persName>
+                    <lb n="120"/>da Maiano.... Fortunatamente l’egregio uomo non insiste
+                    <lb n="121"/>su queste sue ipotesi o mezzo ipotesi che siano, le quali
+                    <lb n="122"/>troppo, a dir vero, apparirebbero campate in aria e attinte
+                </p>
+            
+                <ab>
+                    <note xml:id="n_teoretto2" facs="#note_teoretto2" place="foot">* Teoretto, Cup, XXI,</note>
+                </ab>
+
+            <!--CAMBIO PAGINA-->
+                <pb n="2" facs="#p248" xml:id="pb248"/>  
+                <cb xml:id="c1_p248" n="1" corresp="#pb248"/>
+
+                <p xml:id="p248_paragrafo1_2" facs="#pag248_p1_2">  
+                    <lb n="123"/> piuttosto alla fantasia che a un’induzione consistente e savia.
+                    <lb n="124"/> Il sonetto:
+
+                    <lg type="couplet" xml:id="p248_pulzelletta" facs="#pulzelletta">
+                        <l n="125">Messer <persName ref="#brunettolatini"><forename>Brunetto</forename></persName> questa pulzelletta</l>                    
+                    </lg>
+                </p>    
+
+                <p xml:id="p248_paragrafo2_2" facs="#pag248_p2_2">
+                    <lb n="126"/>attribuito da qualcuno a <persName ref="#dante"><forename>Dante</forename></persName>, di che dice il<persName ref="#castets"><surname>Castets</surname></persName> che
+                    <lb n="127"/>esso serait la préface la plus naturelle del <title ref="#Fiore">Il Fiore</title>, non credo
+                    <lb n="128"/>abbia a veder nulla con questo. Quel sonetto, o sia di <persName ref="#dante"><forename>Dante</forename></persName>
+                    <lb n="129"/>o d’un suo contemporaneo, servì con tutta verosimiglianza
+                    <lb n="130"/>per accompagnare a <persName ref="#brunettolatini"><forename>Brunetto</forename> <surname>Latini</surname></persName> un componimento al-
+                    <lb n="131" break="no"/>legorico, forse una canzone; e il messer Giano in quel so-
+                    <lb n="132" break="no"/>netto ricordato (e nel quale il Castets penderebbe a vedere
+                    <lb n="133"/><persName ref="#Jmeung"><forename>Jehan</forename> <nameLink>de</nameLink> <surname>Meung</surname></persName>) non è probabilmonte se non quel Giano
+                    <lb n="134"/>rimatore più vecchio di <persName ref="#dante"><forename>Dante</forename></persName>, ma pur contemporaneo suo
+                    <lb n="135"/>e del <persName ref="#brunettolatini"><forename>Brunetto</forename> <surname>Latini</surname></persName>, e si risolve probabilmente in Maestro Torri-
+                    <lb n="136" break="no"/>giano, fisico e teologo, e però idoneo a trar fuori i sensi
+                    <lb n="137"/>allegorici o anagogici d’una composizione difficile. Se ci fosse
+                    <lb n="138"/>ragione di ritenere che chi scrisse il Wore si chiamò vera-
+                    <lb n="139" break="no"/>mente <persName ref="#durantegiovanni"><roleName type="honorific">ser</roleName> <surname>Durante</surname></persName>, si potrebbe pensare a quel <persName ref="#durantegiovanni"><roleName type="honorific">ser</roleName> <surname>Durante</surname>
+                    <lb n="140"/><forename>Giovanni</forename></persName>, del quale restano alcuni sonetti indirizzati a <persName ref="#dagomari"><forename>Paolo</forename>
+                    <lb n="141"/><surname>Dagomari</surname></persName> o dell’Abbaco: <ref target="#note_boncompagni" type="noteAnchor">*</ref> nè, quanto a me, osterebbe es-
+                    <lb n="142"/>sere questo Durante un trecentista, per quello che or ora 
+                    <lb n="143"/>son per dire.
+                </p>
+
+                <p xml:id="p248_paragrafo3_2" facs="#pag248_p3_2"  >  
+                    <lb n="144"/>I frati Alberti nel sonetto menzionati non importano
+                    <lb n="145"/>altro, forse, che i valenti nelle interpretazioni, tolta la frase
+                    <lb n="146"/>da maestro <persName ref="#albertomagno"><forename>Alberto</forename> <surname>Magno</surname></persName>, tenuto valentissimo nella inter-
+                    <lb n="147" break="no"/>pretazione delle scritture; mentre poi la roba del buon frate
+                    <lb n="148"/><persName ref="#albertomagno"><forename>Alberto</forename></persName> del son. LXXXVIII del <title ref="#Fiore">Il Fiore</title> significa con tutta pro- 
+                    <lb n="149" break="no"/>babilità l’abito dei domenicani all’ ordine de’ quali maestro
+                    <lb n="150"/><persName ref="#albertomagno"><forename>Alberto</forename></persName> per l’appunto fu scritto.
+                </p>
+
+                <p xml:id="p248_paragrafo4_2" facs="#pag248_p4_2"  >  
+                    <lb n="151"/>Io troverei più d’una difficoltà a riferire il <title ref="#Fiore">Il Fiore</title> al sec-
+                    <lb n="152" break="no"/>olo decimoterzo. Nè a ine fa gran forza il criterio della lin-
+                    <lb n="153" break="no"/>gua. Uno scrittore assai più recente d’un altro, può per
+                    <lb n="154"/>ragioni parecchie, usare una lingua più antica del primo.
+                    <lb n="155"/>È noto esserci stati scrittori i quali per amor di peculiari
+                    <lb n="156"/>condizioni di vita, rimasero fuori del movimento linguistico
+                    <lb n="157"/>e artistico, e scrissero tanto quanto arcaicamente a paragone
+                    <lb n="158"/>de’loro contemporanei. Nel caso nostro, tutto quel che v’ha
+                    <lb n="159"/>di francese nella lingua e nelle mosse sintattiche del <title ref="#Fiore">Il Fiore</title>
+                    <lb n="160"/>(ed è ciò, s’io non erro, che sovrattutto gli dà quella certa
+                    <lb n="161"/>aria di antico) è spiegabile benissimo coll’essere quell’opera
+                    <lb n="162"/>in gran parte una traduzione dal francese. E a riprova di ciò,
+                    <lb n="163"/>vedano un po’i lettori, se non sia vero che dove il poeta,
+                    <lb n="164"/>anzi che tradurre, fa di suo, quella patina d’arcaico si stinga
+                    <lb n="165"/>e quasi scompaia. Pigliamo in esempio il sonetto CI, a pro-
+                    <lb n="166" break="no"/>posito del quale il <persName ref="#castets"><surname>Castets</surname></persName> annota.<quote xml:lang="fr" rend="italic"><persName ref="#Jmeung"><forename>Jehan</forename> <nameLink>de</nameLink> <surname>Meung</surname></persName> ne fait
+                    <lb n="167"/>qu'une énumération: Durante souligne et commente.</quote>
+                    
+                    <lg type="sonnet" xml:id="p248_sonetto" facs="#pag248_sonetto">
+                        <l n="168">l’sì so ben por cuor ogni linguaggio,</l>
+                        <l n="169">Le vite d'esto mondo i' ho provate,</l>
+                        <l n="170">Ch’un’or divento proto un’altra frate,</l>
+                        <l n="171">Or prinzo, or cavaliere, or fante, or paggio.</l>
+                        <l n="172">Secondo cited i’ veggio, mi vantaggio:</l>
+                        <l n="173">Un’altr’or son prelato, un'altra abate;</l>
+                        <l n="174">Molto mi piaccion gouto rogolate</l>
+                        <l n="175">Che con lor copro meglio il mi’ volpaggio.</l>
+                        <l n="176">Ancor mi fo romito e pellegrino,</l>
+                        <l n="177">Chorico o avvocato o giustizioro,</l>
+                        <l n="178">E monaco o calonaco o bighino :</l>
+                        <l n="179">E castellan mi fo o forostiero</l>
+                        <l n="180">E giovane alcun’ ora, o vecchio chino:</l>
+                        <l n="181">A brievi motti, i’, son d'ogni mosticro.</l>
+                    </lg>
+                </p>
+
+                <p xml:id="p248_paragrafo5_2" facs="#pag248_p5_2" >  
+                    <lb n="182"/>Io domando: che c’è qui che non avesse potuto scriverlo
+                    <lb n="183"/>un contemporaneo del <persName ref="#francescopetrarca"><forename>Francesco</forename> <surname>Petrarca</surname></persName>? Perchè, egli è vero che in
+                    <lb n="184"/>scrittori del dugento, come per esempio in <persName ref="#brunettolatini"><forename>Brunetto</forename> <surname>Latini</surname></persName>,
+                    <lb n="185"/>ò manifesta una certa imitazione del Itoman de la Rose; ma
+                    <lb n="186"/>bisogna bene avvertire che per coloro che non oltrepassa-
+                    <lb n="187" break="no"/>rono colla vita il <date when="1200">secolo decimoterzo</date>, quella imitazione si
+                    <lb n="188"/>restringe alla prima parte del poema in discorso, alla scritta
+                </p>
+
+                <ab>
+                <note xml:id="n_boncompagni" facs="#note_boncompagni" place="foot">  
+                    * <biblStruct> <monogr>
+                            <editor>
+                                <persName ref="#Boncompagni">
+                                    <forename>V. <choice><abbr>B.</abbr><expan>Baldassarre</expan></choice></forename> 
+                                    <surname>Boncompagni</surname>
+                                </persName>,
+                            </editor> 
+                            
+                            <title level="m" rend="italic" ref="#opere_LeonardoPisano">Intorno ad alcune opere di Leonardo Pisano, ecc.</title>
+                            
+                            <imprint>
+                                <pubPlace>Roma,</pubPlace> 
+                                <publisher>tip. dolio Beilo Arti,</publisher> 
+                                <date>1854.</date>
+                            </imprint> 
+                            <biblScope unit="pages" from="394" to="395">394, 395.</biblScope> 
+                        </monogr> 
+                    </biblStruct>
+                </note>                
+                </ab>
+
+            <!--CAMBIO COLONNA-->
+                <cb xml:id="c2_p248" n="2" corresp="#pb248"/>  
+
+                <p xml:id="p248_paragrafo6_2" facs="#pag248_p6_2">  
+                    <lb n="189"/>da <persName ref="#dilorris"><forename>Guglielmo</forename> <nameLink>di</nameLink><surname>Lorris</surname></persName>: la seconda e più ampia, quella di
+                    <lb n="190"/><persName ref="#Jmeung"><forename>Jehan</forename> <nameLink>de</nameLink> <surname>Meung</surname></persName>, detto <persName ref="#meung"> <addName type="epithet">Clopinel</addName></persName>, fu composta, com’è noto,
+                    <lb n="191"/>nell’aprirsi del secolo decimoquarto. <persName ref="#brunettolatini"><forename>Brunetto</forename></persName> non pare po-
+                    <lb n="192" break="no"/> tesse conoscere o imitare nel <title ref="#Tesoretto">Tesoretto</title> la seconda parte del
+                    <lb n="193"/>Roman, egli che morì nel <date when="1291">1291</date> e fu in <placeName ref="#fr" type="country">Francia</placeName> del <date when="1260">'6O</date>, al-
+                    <lb n="194" break="no"/>lorché <persName ref="#Jmeung"><forename>Jehan</forename></persName>, so pure era nato, certo era un bambino. Si
+                    <lb n="195"/>noti anche che il <title ref="#Tesoretto">Tesoretto</title> non fu scritto negli ultimi anni
+                    <lb n="196"/>di vita del suo autore, sapendo noi anzi eh’ e’ lo scrisse prima
+                    <lb n="197"/>del <title ref="#Tesoretto">Tesoro</title>. <ref target="#p248_nota2_2" type="noteAnchor">*</ref> Torniamo al nostro <hi rend="italic">rifucitore</hi> e immaginiamo,
+                    <lb n="198"/>come par ragionevole, eli’ egli, anche abitando in <placeName ref="#fr" type="country">Francia</placeName>,
+                    <lb n="199"/>dovesse attendere qualche anno prima che il romanzo di
+                    <lb n="200"/><persName ref="#meung"> <addName type="epithet">Clopinel</addName></persName> pigliasse voga o si diffondesse, in un tempo che, co-
+                    <lb n="201" break="no"/>me ben dice il <persName ref="#castets"><surname>Castets</surname></persName>, <quote xml:lang="fr">le nombre des exemplaires était nêcessai-
+                    <lb n="202" break="no"/>rement petit</quote>, e vedremo che non è indiscretamente gratuito
+                    <lb n="203"/>l’argomentare che il poema del <title ref="#Fiore">Il Fiore</title> (che dopo tutto non
+                    <lb n="204"/>può esser stato l’opera di un giorno) fu composto, di già
+                    <lb n="205"/>avviato, e non forse solo di qualch’anno, il <date when="1300">secolo decimo-
+                    <lb n="206" break="no"/>quarto</date>. Il che parmi possa trarsi anche da un altro argo-
+                    <lb n="207" break="no"/>mento. È noto questo bizzarro fatto : che quel sonetto del
+                    <lb n="208"/>nostro poema il quale comincia:    
+
+                    <lg type="verse" xml:id="p248_pelle_monton" facs="#pelle_monton">
+                        <l n="209">Chi della pelle del monton fasciasse </l>
+                    </lg>
+                </p>    
+
+                <p xml:id="p248_paragrafo7_2" facs="#pag248_p7_2">
+                    <lb n="210"/>e traduce, con qualche diversità d’atteggiamento nelle ter-
+                    <lb n="211" break="no"/>zine, un tratto di <persName ref="#Jmeung"><forename>Jehan</forename> <nameLink>de</nameLink> <surname>Meung</surname></persName>, ha comune la prima  
+                    <lb n="212"/>quartina con un sonetto attribuito con buon fondamento a
+                    <lb n="213"/><persName ref="#bindobonichi"><forename>Bindo</forename> <surname>Bonichi</surname> </persName>, rimatore senese, anch’egli pochissimo amico 
+                    <lb n="241"/>de’ frati, morto nel <date when="1338">1338</date>. Il <persName ref="#bindobonichi"> <surname>Bonichi</surname> </persName>, come si ritrae dalle
+                    <lb n="215"/>sue rime, conobbe l’opera di <persName ref="#Jmeung"><forename>Jehan</forename> <nameLink>de</nameLink> <surname>Meung</surname></persName>e se ne ispirò
+                    <lb n="216"/>più volte. Ora io penso o dico così : La prima quartina del
+                    <lb n="217"/>sonetto ricordato (quello del <persName ref="#bindobonichi"><surname>Bonichi</surname></persName>) diventò popolare: la
+                    <lb n="218"/>si recitava da se come una composizione intera, e la si trova
+                    <lb n="219"/>infatti scritta da sè, a mo’ d’epigramma. Il poeta del <title ref="#Fiore">Il Fiore</title>
+                    <lb n="220"/>che, al vedere, la sapeva a memoria, giunto a dover trad-
+                    <lb n="221" break="no"/>urre il passo del <title ref="#RomandelaRose">Roman</title> che comincia :
+
+                    <lg xml:lang="fr" type="verse" xml:id="p248_Belin" facs="#Belin">
+                        <l n="222">Qui du la toison dan Belin, </l>
+                    </lg>
+                </p>    
+                        
+                <p xml:id="p248_paragrafo8_2" facs="#pag248_p8_2">
+                    <lb n="223"/>disperando di poter far meglio, si servì della quartina bo-
+                    <lb n="224" break="no"/>nichiaua (la quale, come accade, gli s’era a sua insaputa
+                    <lb n="225"/>alquanto variata in mente): pel rimanente fece per conto
+                    <lb n="226"/>suo. È un’ ipotesi questa, lo so : ma gli altri modi di spie-
+                    <lb n="227" break="no"/>gare la cosa non sono forse anch’essi ipotetici? Questo solo
+                    <lb n="228"/>voglio dire che so v’ è alcuno elio accetti la ipotesi mia,
+                    <lb n="229"/>quegli avrà anche ragione di tenere il <title ref="#Fiore">Il Fiore</title> composto dopo
+                    <lb n="230"/>il sonetto del <persName ref="#bindobonichi"><surname>Bonichi</surname></persName>. E siccome i sonetti di quest’autore 
+                    <lb n="231"/>sembrano essere stati lo ultime cose da lui scritte, così ne
+                    <lb n="232"/>viene anche per questo verso che il <title ref="#Fiore">Il Fiore</title> appartiene al
+                    <lb n="233"/><date when="1300">secolo decimoquarto</date> e non al <date when="1200">decimoterzo.</date> Del resto io non 
+                    <lb n="234"/>insisto su ciò, come non insisto mai su induzioni di questo
+                    <lb n="235"/>genere: mi basta avvertire che anche l’ipotesi è strumento
+                    <lb n="236"/>efficace d’ indagine, e nessuno istrumento d’indagine deve
+                    <lb n="237"/>aversi per proibito.
+                </p>
+
+                <p xml:id="p248_paragrafo9_2" facs="#pag248_p9_2"  >  
+                    <lb n="238"/>Come opera d’arte il <title ref="#Fiore">Il Fiore</title> ha molt’ importanza e fornisce
+                    <lb n="239"/>un’altra riprova del sorgere che per tempo fece in <placeName ref="#it">Italia</placeName>il
+                    <lb n="240"/>gusto e il criterio dello scegliere o proporzionare le parti
+                    <lb n="241"/>d’un lavoro artistico ; ciò che anche da sè basterebbe a pre-
+                    <lb n="242" break="no" />nunziare i primi albori del <name type="movement">rinascimento classico</name>. Il tentativo 
+                    <lb n="243"/>di servirsi del sonetto a guisa di strofe epica è pur degno
+                    <lb n="244"/>d’essere studiato. Il sonetto, composizione in tutto italiana,
+                    <lb n="245"/>nacque sostanzialmente lirico. E o esso non sia, com’ io in-
+                    <lb n="246" break="no"/>chino a credere, che una specie di svolgimento o vuoi piut-
+                    <lb n="247" break="no"/>tosto una particolar forma presa dalla Ballata, oppure non
+                    <lb n="248"/>sia altro che la strofe tipica della canzone, presa a sé, e in-
+                    <lb n="249" break="no"/>dipendentemente, esso è pur sempre per parentela e per na-
+                    <lb n="250" break="no"/>tura lirico. E invano lo si volle tramutare e farlo servire
+                    <lb n="251"/>alla narrazione o alla esposizione dottrinale: anche qui
+                    <lb n="252"/>s’avverò la sentenza del satirico latino:
+
+                    <lg xml:id="p248_Naturam" facs="#Naturam">
+                        <l n="253"><quote xml:lang="la" rend="italic">Naturum cipullas furca, tauiuu usque recurret.</quote> </l>
+                    </lg>    
+                </p>
+                <ab>    
+                <note xml:id="p248_nota2_2" facs="#pag248_nota2_2" place="foot"> 
+                    * <bibl> <title level="u" rend="italic" ref="#Tesoretto">Tesoretto</title>, 
+                        <biblScope unit="chapter">Cap. XIV.</biblScope>
+                    </bibl>
+                </note>                
+                </ab>
+                
+            <!--CAMBIO PAGINA-->
+                <pb n="3" facs="#p249" xml:id="pb249"/>  
+                <cb xml:id="c1_p249" n="1" corresp="#pb249"/> 
+
+                <p xml:id="p249_paragrafo1_3" facs="#pag249_p1_3">   
+                    <lb n="254"/> Gli è per questo che la parte prettamente narrativa del
+                    <lb n="255"/><title ref="#Fiore">Il Fiore</title> è, al mio avviso, la più debole e quella che al lett-
+                    <lb n="256" break="no"/>ore parmi debba dilettar meno. Un esempio :
+
+                <cit> 
+                    <quote>
+                        <lg type="sonnet" xml:id="p249_Sonetto_XXXIII" facs="#Sonetto_XXXIII">
+                            <l n="257">Quand’ i’ vidi i marosi sì ’nforzaro</l>
+                            <l n="258">Por lo vento a Provenza che ventava,</l>
+                            <l n="259">C’alberi o vole e ancolo fiaccava,</l>
+                            <l n="260">E nulla ivi valea il bel governare;</l>
+
+                            <l n="261">Fra me medesimo comincia’ a pensare</l>
+                            <l n="262">Ch’era follia so più navicava,</l>
+                            <l n="263">So quel mal tempo prima non passava</l>
+                            <l n="264">Che dal buon posto mi facea lungiaro.</l>
+
+                            <l n="265">Sì ch’i’ allor m’ancolai a una piaggia,</l>
+                            <l n="266">Voggendo ch’ i’ non potea entrar in porto :</l>
+                            <l n="267">La terra mi parea molto salvaggia.</l>
+                            <l n="268">Ivi vernai con molto disconforto.</l>
+
+                            <l n="269">Non sa ch’io mal si sia chi non assaggia</l>
+                            <l n="270">Di quel amor ond’ i’ fu’ quasi morto.</l>
+                        </lg>
+                    </quote> 
+                    <bibl>
+                        <title corresp="#Fiore">Il Fiore</title> (Son. XXXIII).
+                    </bibl>
+                </cit>    
+                </p>
+
+                <p xml:id="p249_paragrafo2_3" facs="#pag249_p2_3">  
+                    <lb n="280"/>Può dirsi un sonetto questo ? No davvero ; sebbene non si
+                    <lb n="281"/>può a meno di trovar belli, e anche appropriati al genere, i
+                    <lb n="282"/>due ultimi versi: ma due soli versi in quattordici son troppo
+                    <lb n="283"/>pochi. Per fortuna, nel poema del nostro anonimo la nar-
+                    <lb n="284" break="no"/>razione e la descrizione è quasi sempre interrotta o intra-
+                    <lb n="285" break="no"/>mezzata da qualche bel tratto pieno di movimento nel pen-
+                    <lb n="286" break="no"/>siero e nella frase. Ma io m’accorgo d’accostarmi alle fron-
+                    <lb n="287" break="no"/>tiere dell’Estetica pura... Ritraggo il piede, reverenteraente
+                    <lb n="288"/>pauroso.            
+                </p>
+
+                <closer xml:id="p249_firma" facs="#pag249_firma" >
+                    <signed rend="align(right) case(allcaps)">
+                        <persName ref="#adolfoborgognoni"><forename>Adolfo</forename> <surname>Borgognoni</surname>.</persName>
+                    </signed>
+                </closer>
+            </div>
+    
+    <!-- bibliografia 1-->
+            <div type="article" n="4" xml:lang="it" source="biblio2">
+                <pb n="1" facs="#biblio2" xml:id="pb239"/>
+                <cb n="1" xml:id="pg239_c1" corresp="#pb239"/>
+                    <head xml:id="biblio2_titolo_81" corresp="pg81_c1" facs="#titolo_81" rend="align(center) case(allcaps)">
+                        <lb/> Bibliografia
+                    </head>
+                <ab xml:id="biblio1_EugenioMusatti" facs="#biblio1_E.Musatti">
+                    <bibl>
+                        <author>
+                            <persName ref="#Eugenio_Musatti">
+                                <forename>Eugenio</forename>
+                                <surname>Musatti</surname>
+                            </persName>
+                        </author>
+                        
+                        <title level="m" rend="italics" ref="#Venezia_conquiste_lista">Venezia e le sue conquiste nel Medio Evo.</title>
+                        
+                        <pubPlace>Verona</pubPlace>
+                        <publisher>Drucker e Tedeschi</publisher>
+                    </bibl>
+                </ab>
+
+                <p xml:id="biblio1_paragrafo1" facs="#biblio1_p1">
+                    <lb n="1"/>Nelle cinquecento pagine che compongono questo volume
+                    <lb n="2"/>non v’è un pensiero nuovo, una nuova notizia. Gli studi
+                    <lb n="3"/>storici veneziani hanno in questi ultimi tempi preso un
+                    <lb n="4"/>grandissimo sviluppo, ma il <persName ref="#Eugenio_Musatti"><roleName type="honorific">sig.</roleName> <surname>Musatti</surname></persName> sembra ignorare
+                    <lb n="5"/>quanto fu recentemente stampato da scrittori nostrali e
+                    <lb n="6"/>forestieri intorno alla politica, al commercio, ai costumi 
+                    <lb n="7"/>della Repubblica. E neppure egli rifà per suo conto al­-
+                    <lb n="8" break="no"/>cuna paziente indagine: gli archivi sono del tutto sconosciuti
+                    <lb n="9"/>all’A. Il quale si serve qua e colà del <title ref="#romania">Romania</title>, pregevo­-
+                    <lb n="10" break="no"/>lissimo ma non sempre esatto scrittore, accetta ad occhi
+                    <lb n="11"/>chiusi i favolosi racconti di alcuni cronisti e unisce insieme
+                    <lb n="12"/>un volume, che dovrebbe trattare delle conquiste veneziane
+                    <lb n="13"/>nell’età di mezzo. Nobile argomento quando si ripensi alle 
+                    <lb n="14"/>origini di <placeName ref="#venezia"><settlement type="city">Venezia</settlement></placeName>, alle lotte, al coraggio, alla gloria di quel
+                    <lb n="15"/>popolo che fu il più sapiente e operoso del medioevo. Lo
+                    <lb n="16"/>storico avrebbe dovuto studiare l’azione che ebbero le
+                    <lb n="17"/>conquiste sulla politica e sui costumi di <placeName ref="#venezia"><settlement type="city">Venezia</settlement></placeName>. Ora il
+                    <lb n="18"/>libro del <persName ref="#Eugenio_Musatti"><surname>Musatti</surname></persName> non corrisponde in alcuna maniera al                        
+                    <lb n="19"/>titolo. Senza alcun lume di critica storica, e facendo base
+                    <lb n="20"/>del suo ragionamento il documento patavino che si riferisce
+                    <lb n="21"/>alla nomina dei tre consoli inviati da <placeName ref="#padova">Padova</placeName> alle lagune
+                    <lb n="22"/>nel 421 documento che vien ritenuto apocrifo, l’A. parla
+                    <lb n="23"/>delle origini di <placeName ref="#venezia"><settlement type="city">Venezia</settlement></placeName>, dei tribuni, dei primi dogi. Le vit­-
+                    <lb n="24" break="no"/>torie dei Veneziani sugli Ungheri, la sommessione della
+                    <lb n="25"/><placeName ref="#dalmazia">Dalmazia</placeName>, le guerre in terraferma e cogli <persName ref="#scaligeri"><surname>Scaligeri</surname></persName>, la <eventName ref="#guerrachioggia">guerra
+                    <lb n="26"/>di <placeName ref="#chioggia"><settlement type="city">Chioggia</settlement></placeName></eventName>, tutto ciò, iu una parola, che avrebbe dovuto
+                    <lb n="27"/>formare il soggetto del libro, è accennato brevemente dal-
+                </p>    
+
+                <p xml:id="biblio1_paragrafo2" facs="#biblio1_p2">
+                    <lb n="28"/>l’A. che segue fedelmente il <persName ref="#Romanin"><surname>Romanin</surname></persName>. L’A. si dilunga in­-                    <lb n="29" break="no"/>vece sulla <eventName ref="#congiurabaiamonte">Congiura di <persName ref="#baiamonte"><forename>Baiamonte</forename></persName></eventName>, sulla <eventName ref="#congiurafaliero">Congiura di <persName ref="#marinfaliero"><forename>Marin</forename>
+                    <lb n="30"/><surname>Faliero</surname></persName></eventName>, sugli amori di <persName ref="#francescopetrarca"><forename>Francesco</forename> <surname>Petrarca</surname></persName> e sulla leggenda 
+                    <lb n="31"/>dei due <persName ref="#foscari"><surname>Foscari</surname></persName>. Ma sulla <eventName ref="#congiurabaiamonte">congiura del <persName ref="#baiamonte"><surname>Tiepolo</surname></persName></eventName>, su quella 
+                    <lb n="32"/>del <persName ref="#marinfaliero"><surname>Faliero</surname></persName> e sulla storia dei <persName ref="#foscari"><surname>Foscari</surname></persName>, l’A. ripete le solite 
+                    <lb n="33"/>favole dei novellieri, senza far suo pro degli ultimi studi 
+                    <lb n="34"/>e dei documenti recentemente pubblicati.
+                </p>
+
+                <p xml:id="biblio1_paragrafo3" facs="#biblio1_p3">
+                    <lb n="35"/>Nè la forma compensa in qualche modo la povertà dei pen­-
+                    <lb n="36" break="no"/>sieri e delle notizie. L’A. nella prefazione si rivolge ai lettori 
+                    <lb n="37"/>dotti. In tal caso è per lo meno superfluo avvertire che Se­-
+                    <lb n="38" break="no"/>nato viene dal latino Senex (pag. 6), che oratore volea dire 
+                    <lb n="39"/>ambasciatore (pag. 10), che <persName ref="#enea"><forename>Enea</forename></persName> era un principe troiano, di cui
+                    <lb n="40"/><persName ref="#virgilio"><forename>Virgilio</forename></persName>, il principe dei poeti latini, glorificato dal principe dei
+                    <lb n="41"/>poeti italiani (<persName ref="#dante"><forename>Dante</forename> <surname>Alighieri</surname></persName>), fa l'eroe del suo poema <q rend="pre(«) post(»)">Enei­-
+                    <lb n="42" break="no"/>de </q> (pag. 10); che la corona ferrea era nei <eventName ref="#funerali_V.E.">funerali del <persName ref="#vittorioemanuele"><roleName type="honorific">Re</roleName>
+                    <lb n="43"/><forename>Vittorio</forename> <forename>Emanuele</forename></persName></eventName>, tenuta dal <persName ref="#Correnti"><roleName type="honorific">comm.</roleName><surname> Correnti</surname></persName>, segretario 
+                    <lb n="44"/>dell’<orgName ref="#OrdineMauriziano">Ordine Mauriziano</orgName> (pag. G7). Nè giova alla severità 
+                    <lb n="45"/>della storia raccontare, a proposito delle condizioni antiche 
+                    <lb n="46"/>delle venete lagune, come nel <date when="1869">1869</date> il <persName ref="#amedeo"><roleName type="honorific">principe</roleName> <forename>Amedeo</forename> </persName>
+                    <lb n="47"/>abbia fatto il giro della <placeName ref="#piazzasanmarco">Piazza di San Marco</placeName>, e come l'egregio                        <lb n="48"/><persName ref="#aiotti"><roleName>comm.</roleName> <forename>P.</forename> <surname>Aiotti</surname></persName> abbia inizialo nel <date when="1879">1879</date> nella sua Gazzetta
+                    <lb n="49"/>una sottoscrizione a favore dei danneggiati dell'inondazione 
+                    <lb n="50"/>(pag. 43). Ma quando si leggono tali inutilità, e s’incontrano 
+                    <lb n="51"/>quasi ad ogni pagina gravi inesattezze, e si vede che l’A. <!-- l'A. ??-->
+                    <lb n="52"/>discute seriamente sulla <title ref="#StoriaConsiglioX">Storia del Consiglio dei X</title> del 
+                    <lb n="53"/><persName ref="#Macchi"><surname>Macchi</surname></persName> (pag. 279), si conclude che l’A. stesso, checché 
+                    <lb n="54"/>egli dica nella prefazione, ha avuto intenzione non già di 
+                    <lb n="55"/>fare un libro per gli studiosi, ma di illustrare alcune leg­-
+                    <lb n="56" break="no"/>gende della storia veneziana, come ad esempio quelle del 
+                    <lb n="57"/>Faliero e dei <persName ref="#foscari"><surname>Foscari</surname></persName>, senza far suo pro delle ricerche re­-
+                    <lb n="58"/>centi e dei documenti, ma ripetendo anco una volta le fa­-
+                    <lb n="59" break="no"/>vole sulla scritta dello <persName ref="#Steno"><surname>Steno</surname></persName> e sui rintocchi della campana 
+                    <lb n="60"/>che al <persName ref="#Malipiero"><forename>Malipiero</forename></persName> annunziava la sua elezione al trono e al 
+                    <lb n="61"/><persName ref="#foscari"><surname>Foscari</surname></persName> la sua agonia. In tal modo il <persName ref="#Eugenio_Musatti"><roleName type="honorific">sig.</roleName> <surname>Musatti</surname></persName> avrebbe 
+                    <lb n="62"/>potuto fare un libro di piacevole lettura, se avesse curato 
+                    <lb n="63"/>un po’ più la lingua e lo stile.
+                </p> 
+            </div>
+    <!-- bibliografia 2-->
+            <div type="article" n="3" xml:lang="it" source="biblio1">
+                <pb n="1" facs="#pag32" xml:id="pb32"/>
+                <cb n="1" xml:id="pg32_c1" corresp="#pb32"/>
+                <head xml:id="biblio1_titolo" corresp="pg32_c1" facs="#biblio1_tit" rend="align(center) case(allcaps)">
+                    <lb/> Bibliografia
+                </head>
+                <ab xml:id="biblio2_CarloFuchs" facs="#biblio2_C.Fuchs">
+                    <bibl> 
+                        <author>
+                            <persName ref="#CarloFuchs">
+                                <forename>Carlo</forename>
+                                <surname>Fuchs</surname>
+                            </persName>
+                        </author>
+                        
+                        <title level="m" rend="italics" ref="#VulcaniFuchs">Vulcani e Terremoti...</title>
+                        
+                        <pubPlace>Milano</pubPlace>
+                        <publisher>fratelli Dumolard</publisher>
+                        <date when="1881">1881</date> 
+                    </bibl>
+                </ab>
+
+                <p xml:id="biblio2_paragrafo1" facs="#biblio2_p1"> 
+                    <lb n="1"/>In tutte le scienze l’uomo ha compiuto notevoli pro­-
+                    <lb n="2" break="no"/>gressi negli ultimi anni, ma vi sono alcuni rami dello 
+                    <lb n="3"/>scibile per i quali ognuno degli ultimi otto o dieci anni 
+                    <lb n="4"/>conta almeno per un lustro. Così rapido si è verificato il 
+                    <lb n="5"/>progresso, che un libro pubblicato cinque o sei anni addie­-
+                    <lb n="6" break="no"/>tro è già vecchio ed il non trovarvi cenno alcuno di teorie, 
+                    <lb n="7"/>di principii recentemente discussi, limita o di molto l’inte­-
+                    <lb n="8" break="no"/>resse dell’opera. Questo che può dirsi in genere di pressoché 
+                    <lb n="9"/>tutti i rami delle scienze naturali, è sopratutto vero per la
+                    <lb n="10"/><seg ana="#tema_scienza">sismologia</seg>, alla quale i più recenti studi italiani mutarono 
+                    <lb n="11"/>quasi può dirsi interamente l’indirizzo.
+                </p>    
+
+                <p xml:id="biblio2_paragrafo2" facs="#biblio2_p2">
+                    <lb n="12"/>L’opera del <persName ref="#CarloFuchs"><surname>Fuchs</surname></persName>, pubblicata in <placeName ref="#germania">Germania</placeName> nel <date when="1875">1875</date>,
+                    <lb n="13"/>viene ora fatta conoscere al pubblico italiano: essa viene
+                    <lb n="14"/>in certo modo ad incunearsi fra i due volumi di studi sulla
+                    <lb n="15"/>meteorologia endogena, appartenenti alla medesima <orgName ref="#Biblioteca_S">Biblio­-
+                    <lb n="16" break="no"/>teca Scientifica Internazionale</orgName> e nei quali il <persName ref="#derossi"><roleName type="office">prof.</roleName><forename>M. S.</forename> <nameLink>De</nameLink>
+                    <lb n="17"/><surname>Rossi</surname></persName> ha saputo e saprà condensare il buono ed il meglio 
+                    <lb n="18"/>degli studi italiani sulla <seg ana="#tema_scienza">sismologia</seg> ; eppure invano vi si cer­-
+                    <lb n="19" break="no"/>cherebbe il benché minimo cenno di quégli studi, i quali hanno 
+                    <lb n="20"/>dato un nuovo e più fecondo indirizzo a questo interessantis­- 
+                    <lb n="21" break="no"/>simo ramo delle scienze naturali. Sotto questo riguardo la pub­-
+                </p> 
+
+                <p xml:id="biblio2_paragrafo3" facs="#biblio2_p3">
+                    <lb n="22"/>blicazione di un tale lavoro in <placeName ref="#it">Italia</placeName> è un anacronismo. Oggidì 
+                    <lb n="23"/>anche i più strenui avversarli dei cosiddetti moti microsi­-
+                    <lb n="24" break="no"/>smici sono ridotti al silenzio, e fra le <title ref="#IstruzioniIssel">Istruzioni scientifiche 
+                    <lb n="25"/>per i viaggiatori</title> raccolte da <persName ref="#ArturoIssel"><forename>Arturo</forename> <surname>Issel</surname></persName> e testé pubblicate 
+                    <lb n="27"/>comprese anche quelle relative alla osservazione dei minimi 
+                    <lb n="28"/>movimenti del suolo. A nostro avviso quindi qualunque 
+                    <lb n="29"/>opera di <seg ana="#tema_scienza">sismologia</seg> data alla luce ai nostri giorni, nella 
+                    <lb n="30"/>quale non sia fatta una giusta parte allo studio di tali fe­-
+                    <lb n="31" break="no"/>nomeni è necessariamente incompleta. Noi non vogliamo 
+                    <lb n="32"/>certamente diro con ciò che l’opera del <persName ref="#CarloFuchs"><surname>Fuchs</surname></persName> non offra del 
+                    <lb n="33"/>rimanente pregi singolari, e quantunque ai terremoti ci sem­-
+                    <lb n="34" break="no"/>bri fatta una parto troppo limitata e nulla vi si contenga 
+                    <lb n="35"/>di originale e nuovo, pure deve riconoscersi che il poco che 
+                    <lb n="36"/>no è detto serba buone proporzioni e che vi si trovano enun­-
+                    <lb n="37" break="no"/>ciate idee chiare e precise.
+                </p> 
+
+                <p xml:id="biblio2_paragrafo4" facs="#biblio2_p4">
+                    <lb n="38"/>Di gran lunga migliore è la parte dell’opera che riguarda 
+                    <lb n="39"/>i vulcani e sopratutto il libro quinto che contiene la geo­-
+                    <lb n="40" break="no"/>grafia dei vulcani; anzi crediamo fermamente che mai prima 
+                    <lb n="41"/>d’ora sia stata data una così ricca enumerazione dei vulcani, 
+                    <lb n="42"/>accompagnata da così esatto notizie, almeno per quelli più 
+                    <lb n="43"/>noti o più facilmente accessibili.
+                </p> 
+
+                <p xml:id="biblio2_paragrafo5" facs="#biblio2_p5">
+                    <lb n="44"/>Un appunto che può muoversi a tutto il lavoro consi­-
+                    <lb n="45" break="no"/>derato nel suo complesso, si è quello che riguarda la totale 
+                    <lb n="46"/>mancanza di citazioni delle molte fonti alle quali necessa­-
+                    <lb n="47" break="no"/>riamente avrà dovuto ricorrere FA.; citazioni le quali ci
+                    <lb n="48"/>sembrano tanto più necessarie per questo genere di libri, 
+                    <lb n="49"/>che non corrono soltanto per le mani degli studiosi, ma 
+                    <lb n="50"/>anche per le mani di persone che desiderano d’acquistare 
+                    <lb n="51"/>un certo grado di coltura generale, e quindi devono, almeno 
+                    <lb n="52"/>per lo principali questioni, additare la via da seguirsi a co­-
+                    <lb n="53" break="no"/>loro che volessero maggiormente approfondirle.
+                </p> 
+
+                <p xml:id="biblio2_paragrafo6" facs="#biblio2_p6">
+                    <lb n="54"/>Della traduzione diremo soltanto che essanoti ci sembra 
+                    <lb n="55"/>eseguita sull'originale tedesco, ma bensì sulla versione fran­-
+                    <lb n="56" break="no"/>cese che dell’opera stessa fu pubblicata qualche anno fa 
+                    <lb n="57"/>nella <orgName ref="#Biblioteca_S">Bibliothèque Scientifique Internationale</orgName> edita da <persName ref="#GermerBailliere"><forename>Germer</forename>
+                    <lb n="58"/><surname>Baillière.</surname></persName>
+                </p> 
+            </div>
+    <!--Notizie-->
+            <div type="article" n="6" xml:lang="it" source="notizie">
+                <pb n="1" facs="#pg32" xml:id="pb32_1"/>
+                <cb n="2" xml:id="pg32_c2" corresp="#pb32_1"/>
+                    <head xml:id="notizie_titolo" facs="#notizie_tit" rend="align(center) case(allcaps)">
+                        <lb/>Notizie
+                    </head>
+        
+            <list rend="pre(—)">
+                    
+            <item xml:id="notizie_prima" facs="#notizie_1"> 
+            <lb n="1"/>Il signor <persName ref="#Grunhagen"><forename>M.</forename> <forename>C.</forename> <surname>Grünhagen</surname></persName>, professore a <placeName ref="#Breslau">Breslau</placeName>, pubblica in una 
+            <lb n="2"/>edizione di Perthes una storia della <eventName ref="#PrimaGuerraSlesia">prima guerra di <placeName ref="#Slesia">Slesia</placeName></eventName> (<title ref="#StoriaGuerraSlesia">Geschichte 
+            <lb n="3"/>des ersten Schlesischen Krieges</title>). L’opera si divide in due volumi; il 
+            <lb n="4"/>primo è già pubblicato ed arriva fino al <eventName ref="#TrattatoKlein">trattato di Klein-Schnelleudorf</eventName>.
+            <lb/>
+
+            <p xml:id="notizie_prima_firma" facs="#notizie_1_firma" rend="align(right) case(allcaps)">
+                <orgName ref="#revue">Renue Critique.</orgName>
+            </p>
+            </item>
+
+            <item xml:id="notizie_seconda" facs="#notizie_2"> 
+            <lb n="1"/>Il signor <persName ref="#Bahder"><forename>M.</forename> <forename>K.</forename> <nameLink>de</nameLink><surname> Bahder</surname></persName> quanto prima pubblicherà, rimpastato,
+            <lb n="2"/>il lavoro di <persName ref="#Hoffman"><surname>Hoffman</surname></persName>, <title ref="#grundriss">Grundriss der deutschen Philologie</title>, e il signor <persName ref="#Michaelis"> <forename>M.</forename>
+            <lb n="3"/><forename>Ad.</forename><surname>Michaelis</surname></persName> di <placeName ref="#Strasburgo">Strasburgo</placeName> pubblicherà una scelta di <title ref="#LettereJahn">lettere di <persName ref="#OttoJahn"><forename>Otto</forename>
+            <lb n="4"/><surname>Jahn</surname></persName></title>.
+            <lb/>
+            
+            <p xml:id="notizie_seconda_firma" facs="#notizie_2_firma" rend="align(right) case(allcaps)">
+                <orgName ref="#revue">Renue Critique.</orgName>
+            </p>
+            </item>
+
+            </list>
+            </div>                    
+        </body>
+
+        <back>
+            <div>
+                <listPerson>
+                    <head>Lista persone o personaggi:</head>
+                    
+                    <person xml:id="Giovannino" sex="M">
+                        <persName>
+                            <forename>Giovannino</forename>
+                        </persName>
+                        <occupation>Soldato/Volontario</occupation>
+                    </person>
+
+                    <person xml:id="Francesco" sex="M">
+                        <persName>
+                            <forename>Francesco</forename> 
+                            <forename>Paolo</forename> 
+                            <surname>Cestaro</surname>
+                        </persName>
+                        <occupation>Storico e pubblicista</occupation>
+                        <birth>
+                            <date>2 gennaio 1845</date>
+                            <placeName>Eboli</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1909</date>
+                            <placeName>Ancona</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                    </person>
+
+                    <person xml:id="castets" sex="M">
+                        <persName>
+                            <forename>Ferdinando</forename> 
+                            <surname>Castets</surname>
+                        </persName>
+                        <occupation>Professore</occupation>
+                        <birth>
+                            <date>29 aprile 1838</date>
+                            <placeName>Bordeaux</placeName>
+                            <location><country>Francia</country></location>
+                        </birth>
+                        <death>
+                            <date>24 marzo 1921</date>
+                            <placeName>Marsiglia</placeName>
+                            <location><country>Francia</country></location>
+                        </death>
+                        <note>È stato un accademico e politico francese, preside della Facoltà di lettere di Montpellier e sindaco di quella città sotto la Terza Repubblica</note>
+                    </person>
+
+                    <person xml:id="Monaci" sex="M">
+                        <persName>
+                            <forename>Ernesto</forename> 
+                            <surname>Monaci</surname>
+                        </persName>
+                        <occupation>Filologo/ Professore</occupation>
+                        <birth>
+                            <date>20 febbraio 1844</date>
+                            <placeName>Soriano nel Cimino (Viterbo)</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1° maggio 1918</date>
+                            <placeName>Roma</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>È stato un filologo italiano.</note>
+                    </person>
+                    
+                    <person xml:id="Ancona" sex="M"> 
+                        <persName>
+                            <forename>Alessandro</forename> 
+                            <nameLink>D'</nameLink>
+                            <surname>Ancona</surname>
+                        </persName>
+                        <occupation>Critico letterario</occupation>
+                        <birth>
+                            <date>20 febbraio 1835</date>
+                            <placeName>Pisa</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>8 novembre 1914</date>
+                            <placeName>Firenze</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>È stato uno storico della letteratura, filologo, giornalista e politico italiano. È ricordato per essere stato uno dei massimi esponenti della "scuola storica", che affrontava lo studio della letteratura e degli autori da un punto di vista storico e filologico.</note>
+                    </person>
+
+                    <person xml:id="Ubaldini" sex="M">
+                        <persName>
+                            <surname>Ubaldini</surname>
+                        </persName> 
+                        <note>Gli Ubaldini sono una famiglia nobile comitale che governò sul Mugello dal VII secolo al 1373; in seguito sopravvisse un ramo collaterale. Forse di origine longobarda, edificarono numerosi castelli e rocche.</note>
+                    </person>
+
+                    <person xml:id="CenedallaChitarra" sex="M">
+                        <persName>
+                            <forename>Cene</forename> 
+                            <nameLink>dalla</nameLink> 
+                            <surname>Chitarra</surname>
+                        </persName>
+                        <occupation>Poeta</occupation>
+                        <birth>
+                            <date>XIII secolo</date>
+                            <placeName>Arezzo</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1336</date>
+                            <placeName>Arezzo</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>È stato un paroliere e giullare italiano. L'epiteto "da la chitarra" gli venne dallo strumento musicale col quale accompagnava il canto dei suoi versi. Appartenne ai cosiddetti poeti giocosi toscani. </note>
+                    </person>
+                    
+                    <person xml:id="brunettolatini" sex="M">
+                        <persName>
+                            <forename>Brunetto</forename> 
+                            <surname>Latini</surname>
+                        </persName>
+                        <birth>
+                            <date>1220</date>
+                            <placeName>Firenze</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1294</date>
+                            <placeName>Firenze</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>È stato uno scrittore, poeta, politico e notaio italiano, autore di opere in volgare italiano e francese. Fu notissimo in età medioevale per la sua poesia di carattere etico - morale, e come autore del Tesoretto e del Livres dou Tresor.</note>
+                    </person>
+
+                    <person xml:id="barberino" sex="M">
+                        <persName>
+                            <forename>Francesco</forename> 
+                            <nameLink>da</nameLink> 
+                            <surname>Barberino</surname>
+                        </persName>
+                        <birth>
+                            <date>1264</date>
+                            <placeName>Barberino Val D'Elsa</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1348</date>
+                            <placeName>Firenze</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>È stato un notaio e poeta italiano.</note>
+                    </person>
+
+                    <person xml:id="Jmeung" sex="M">
+                        <persName>
+                            <forename>Jehan</forename> 
+                            <nameLink>de</nameLink> 
+                            <surname>Meung</surname>
+                            <addName type="epithet">Clopinel</addName>
+                        </persName>
+                        <birth>
+                            <date>1240</date>
+                            <placeName>Meung-sur-Loire</placeName>
+                            <location><country>Francia</country></location>
+                        </birth>
+                        <death>
+                            <date>1305</date>
+                            <placeName>Parigi</placeName>
+                            <location><country>Francia</country></location>
+                        </death>
+                        <note>È stato un poeta francese del XIII secolo, noto soprattutto per la sua continuazione del Roman de la Rose.</note> 
+                    </person>
+
+                    <person xml:id="dilorris" sex="M">
+                        <persName>
+                            <forename>Guglielmo</forename> 
+                            <nameLink>di</nameLink> 
+                            <surname>Lorris</surname>
+                        </persName>
+                        <birth>
+                            <date>1200</date>
+                            <placeName>Francia</placeName>
+                            <location><country>Francia</country></location>
+                        </birth>
+                        <death>
+                            <date>1238</date>
+                            <placeName>Francia</placeName>
+                            <location><country>Francia</country></location>
+                        </death>
+                        <note>È stato un poeta francese del Medioevo, primo autore del poema allegorico Le Roman de la Rose (Il Romanzo della Rosa), che ebbe enorme diffusione per tutti i secoli seguenti.</note>
+                    </person>
+
+                    <person xml:id="dante" sex="M">
+                        <persName>
+                            <forename>Dante</forename> 
+                            <surname>Alighieri</surname>
+                        </persName>
+                        <nationality>Italia</nationality>
+                        <occupation> Poeta, scrittore, politico</occupation>
+                        <birth> 
+                            <date>1265</date> 
+                            <placeName>Firenze</placeName> 
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death> 
+                            <date>1321</date> 
+                            <placeName>Ravenna</placeName> 
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note>Dante Alighieri, o Alighiero, battezzato Durante di Alighiero degli Alighieri e anche noto con il solo nome di Dante, della famiglia Alighieri, è stato un poeta, scrittore e politico italiano. </note>
+                    </person>
+
+                    <person xml:id="durantegiovanni" sex="M">
+                        <persName>
+                            <forename>Giovanni</forename> 
+                            <surname>Durante</surname>
+                        </persName> 
+                    </person>
+
+                    <person xml:id="dagomari" sex="M">
+                        <persName>
+                            <forename>Paolo</forename> 
+                            <surname>Dagomari</surname>
+                        </persName>
+                        <birth> 
+                            <date>1282</date> 
+                            <placeName>Prato</placeName> 
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death> 
+                            <date>1374</date> 
+                            <placeName>Firenze</placeName> 
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note> Paolo Dagomari detto anche Paolo dell'Abbaco è stato un matematico, astronomo e poeta italiano.</note>
+                    </person>
+
+                    <person xml:id="albertomagno" sex="M">
+                        <persName>
+                            <forename>Alberto</forename> 
+                            <surname>Magno</surname>
+                        </persName>
+                        <birth> 
+                            <date>tra il 1193 e il 1206</date> 
+                            <placeName>Lauingen</placeName> 
+                            <location><country>Germania</country></location> 
+                        </birth>
+                        <death> 
+                            <date>15 novembre 1280</date> 
+                            <placeName>Colonia</placeName> 
+                            <location><country>Germania</country></location> 
+                        </death>
+                        <note>Alberto Magno di Bollstädt, detto Doctor Universalis, conosciuto anche come Alberto il Grande o Alberto di Colonia, è stato un vescovo cattolico, scrittore e filosofo tedesco appartenente all'ordine domenicano.</note>
+                    </person>
+
+                    <person xml:id="bindobonichi" sex="M">
+                        <persName>
+                            <forename>Bindo</forename> 
+                            <surname>Bonichi</surname>
+                        </persName>
+                        <birth> 
+                            <date>1260</date> 
+                            <placeName>Siena</placeName> 
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death> 
+                            <date>3 gennaio 1337</date> 
+                            <placeName>Siena</placeName> 
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note>È stato un religioso e poeta italiano.</note>
+                    </person>
+
+                    <person xml:id="adolfoborgognoni" sex="M">
+                        <persName>
+                            <forename>Adolfo</forename> 
+                            <surname>Borgognoni</surname>
+                        </persName>  
+                        <birth> 
+                            <date>4 novembre 1840</date> 
+                            <placeName>Corropoli</placeName> 
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death> 
+                            <date>31 ottobre 1893</date> 
+                            <placeName>Pavia</placeName> 
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note>È stato un poeta, scrittore e critico letterario italiano. Fu battezzato come Luigi. Fu professore di letteratura italiana all'Università di Pavia.</note>
+                    </person> 
+
+                    <person xml:id="CarloFuchs" sex="M"> 
+                        <persName>
+                            <forename>Carlo</forename> 
+                            <surname>Fuchs</surname>
+                        </persName>
+                        <nationality>Tedesco</nationality>
+                        <occupation>Scienziato</occupation>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="derossi" sex="M">
+                        <persName>
+                            <forename>M.</forename> 
+                            <forename>S.</forename> 
+                            <nameLink>De</nameLink> 
+                            <surname>Rossi</surname>
+                        </persName>
+                        <birth>
+                            <date>30 ottobre 1834</date>
+                            <placeName>Roma</placeName>
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death>
+                            <date>23 ottobre 1898</date>
+                            <placeName>Rocca di Papa</placeName>
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note>Michele Stefano De Rossi è stato un geofisico italiano. Si distinse nel campo della sismologia, aprendo la strada allo sviluppo delle scale di misurazione dell'intensità dei terremoti. </note>
+                    </person>
+
+                    <person xml:id="ArturoIssel" sex="M">
+                        <persName>
+                            <forename>Arturo</forename> 
+                            <surname>Issel</surname>
+                        </persName>
+                        <birth>
+                            <date>11 aprile 1842</date>
+                            <placeName>Genova</placeName>
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death>
+                            <date>27 novembre 1922</date>
+                            <placeName>Genova</placeName>
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note>Arturo Issel è stato uno scienziato, geologo, paleontologo, e malacologo italiano.</note>
+                    </person>
+
+                    <person xml:id="GermerBailliere" sex="M"> 
+                        <persName>
+                            <forename>Germer</forename> 
+                            <surname>Baillière</surname>
+                        </persName>
+                        <note>Editore francese</note>
+                    </person>  
+
+                    <person xml:id="Eugenio_Musatti" sex="M"> 
+                        <persName>
+                            <forename>Eugenio</forename> 
+                            <surname>Musatti</surname>
+                        </persName>
+                        <nationality>Italia</nationality>
+                        <occupation>Scrittore</occupation>
+                        <birth> 
+                            <date>10 aprile 1844</date> 
+                            <placeName>Venezia</placeName> 
+                            <location><country>Italia</country></location> 
+                        </birth>
+                        <death> 
+                            <date>19 dicembre 1928</date> 
+                            <placeName>Padova</placeName> 
+                            <location><country>Italia</country></location> 
+                        </death>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="Romanin" sex="M">
+                        <persName>
+                            <surname>Romanin</surname>
+                        </persName>
+                        <birth>
+                            <date>27 luglio 1808</date>
+                            <placeName>Trieste</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>9 settembre 1861</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Samuele Romanin, storico</note>
+                    </person>
+
+                    <person xml:id="scaligeri">
+                        <persName>
+                            <surname>Scaligeri</surname>
+                        </persName>
+                        <note>Famiglia nobiliare</note>
+                    </person>
+
+                    <person xml:id="baiamonte" sex="M">
+                        <persName>
+                            <forename>Baiamonte</forename> 
+                            <surname>Tiepolo</surname>
+                        </persName>  
+                        <birth>
+                            <date>---</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1328</date>
+                            <placeName>Croazia</placeName>
+                            <location><country>Croazia</country></location>
+                        </death>
+                        <note>È stato un rivoluzionario italiano della Repubblica di Venezia.</note>
+                    </person>
+
+                    <person xml:id="marinfaliero" sex="M">
+                        <persName>
+                            <forename>Marin</forename> 
+                            <surname>Faliero</surname>
+                        </persName>
+                        <birth>
+                            <date>1274</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>17 aprile 1355</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Marino Faliero è stato il 55º doge della Repubblica di Venezia, dal 1354 fino al 1355, anno in cui fu destituito e giustiziato dopo un tentato colpo di stato.</note>
+                    </person> 
+
+                    <person xml:id="francescopetrarca" sex="M">
+                        <persName>
+                            <forename>Francesco</forename> 
+                            <surname>Petrarca</surname>
+                        </persName>
+                        <birth>
+                            <date>20 luglio 1304</date>
+                            <placeName>Arezzo</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>20 luglio 1304</date>
+                            <placeName>Arquà Petrarca (Padova)</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Francesco Petrarca è stato uno scrittore, poeta, filosofo e filologo italiano, considerato il precursore dell'umanesimo e uno dei fondamenti della letteratura italiana.</note>
+                    </person>
+
+                    <person xml:id="foscari">
+                        <persName>
+                            <surname>Foscari</surname>
+                        </persName>
+                        <birth>
+                            <date>19 luglio 1373</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1° novembre 1457</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Famiglia o Francesco Foscari</note>
+                    </person> 
+
+                    <person xml:id="enea">
+                        <persName>
+                            <forename>Enea</forename>
+                        </persName>
+                        <note>Enea è una figura centrale della mitologia greco-romana, principe troiano figlio di Anchise e della dea Afrodite (Venere), noto soprattutto come protagonista dell'Eneide di Virgilio.</note>
+                    </person>
+
+                    <person xml:id="virgilio" sex="M">
+                        <persName>
+                            <forename>Virgilio</forename>
+                        </persName> 
+                        <note>È stato il più celebre poeta romano dell'età augustea, considerato il massimo interprete della cultura latina.</note>
+                    </person>
+
+                    <person xml:id="vittorioemanuele" sex="M">
+                        <persName>
+                            <forename>Vittorio</forename> 
+                            <forename>Emanuele</forename> 
+                            <genName>II</genName>
+                        </persName>
+                        <birth>
+                            <date>14 marzo 1820</date>
+                            <placeName>Palazzo Carignano, Torino</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date> 9 gennaio 1878</date>
+                            <placeName>Roma</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Vittorio Emanuele II di Savoia è stato l'ultimo re di Sardegna e il primo re d'Italia. Dal 1849 al 1861 fu inoltre duca di Savoia, principe di Piemonte e duca di Genova.</note>
+                    </person>
+
+                    <person xml:id="Correnti" sex="M">
+                        <persName>
+                            <roleName>comm.</roleName> 
+                            <surname>Correnti</surname>
+                        </persName>
+                        <birth>
+                            <date>3 gennaio 1815</date>
+                            <placeName>Milano</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>4 ottobre 1888</date>
+                            <placeName>Lesa</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Cesare Correnti è stato un funzionario, patriota e politico italiano, deputato del regno di Sardegna e poi del regno d'Italia dal 1849 fino alla sua nomina a senatore nella XVI legislatura e fino alla morte.</note>
+                    </person>
+
+                    <person xml:id="amedeo" sex="M">
+                        <persName>
+                            <roleName>Principe</roleName> 
+                            <forename>Amedeo</forename>
+                        </persName>
+                        <note>Il nome "Principe Amedeo" si riferisce principalmente ad Amedeo di Savoia-Aosta (1845-1890), figlio di Vittorio Emanuele II, primo Duca d'Aosta e re di Spagna dal 1871 al 1873.</note>
+                    </person>
+
+                    <person xml:id="aiotti" sex="M">
+                        <persName>
+                            <roleName>comm.</roleName> 
+                            <forename>P.</forename> 
+                            <surname>Aiotti</surname>
+                        </persName>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="Macchi" sex="M">
+                        <persName>
+                            <surname>Macchi</surname>
+                        </persName>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="Steno" sex="M">
+                        <persName>
+                            <surname>Steno</surname>
+                        </persName>
+                        <birth>
+                            <date>1331</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>26 dicembre 1413</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Michele Steno o Sten è stato un politico e diplomatico italiano, doge della Repubblica di Venezia dal 1º dicembre 1400 fino alla sua morte.</note>
+                    </person>
+
+                    <person xml:id="Malipiero" sex="M">
+                        <persName>
+                            <surname>Malipiero</surname>
+                        </persName>
+                        <birth>
+                            <date>1392</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>1462</date>
+                            <placeName>Venezia</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Pasquale Malipiero è stato un politico e diplomatico italiano, 66º doge della Repubblica di Venezia dal 30 ottobre 1457 alla morte.</note>
+                    </person>
+
+                    <person xml:id="Boncompagni" sex="M">
+                        <persName>
+                            <forename>Baldassarre</forename> 
+                            <surname>Boncompagni</surname>
+                        </persName>
+                        <birth>
+                            <date>10 maggio 1821</date>
+                            <placeName>Roma</placeName>
+                            <location><country>Italia</country></location>
+                        </birth>
+                        <death>
+                            <date>13 aprile 1894</date>
+                            <placeName>Roma</placeName>
+                            <location><country>Italia</country></location>
+                        </death>
+                        <note>Baldassarre Boncompagni Ludovisi, principe di Piombino, è stato un matematico e storico della scienza italiano.</note>
+                    </person>
+
+                    <person xml:id="Grunhagen" sex="M">
+                        <persName>
+                            <forename>M.</forename> 
+                            <forename>C.</forename> 
+                            <surname>Grünhagen</surname>
+                        </persName>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="Bahder" sex="M">
+                        <persName>
+                            <forename>M.</forename> 
+                            <forename>K.</forename> 
+                            <nameLink>de</nameLink> 
+                            <surname>Bahder</surname>
+                        </persName>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="Hoffman" sex="M">
+                        <persName>
+                            <surname>Hoffman</surname>
+                        </persName>
+                        <note>Attualmente, online, non si trovano altre informazioni.</note>
+                    </person>
+
+                    <person xml:id="Michaelis" sex="M">
+                        <persName>
+                            <forename>M.</forename> 
+                            <forename>Ad.</forename> 
+                            <surname>Michaelis</surname>
+                        </persName>
+                        <birth>
+                            <date>16 gennaio 1875</date>
+                            <placeName>Berlino</placeName>
+                            <location><country>Germania</country></location>
+                        </birth>
+                        <death>
+                            <date>8 ottobre 1949</date>
+                            <placeName>New York</placeName>
+                            <location><country>Stati Uniti</country></location>
+                        </death>
+                        <note>Leonor Michaelis è stato un biochimico, chimico fisico e medico tedesco</note>
+                    </person>
+
+                    <person xml:id="OttoJahn" sex="M">
+                        <persName>
+                        <forename>Otto</forename> 
+                        <surname>Jahn</surname>
+                        </persName>
+                        <birth>
+                            <date>16 giugno 1813</date>
+                            <placeName>Kiel</placeName>
+                            <location><country>Germania</country></location>
+                        </birth>
+                        <death>
+                            <date>9 settembre 1869</date>
+                            <placeName>Gottinga</placeName>
+                            <location><country>Stati Uniti</country></location>
+                        </death>
+                        <note>Otto Jahn è stato un compositore e archeologo tedesco, filologo e critico d'arte.</note>
+                    </person>
+
+                </listPerson>
+               
+
+                <listOrg>
+                    <head>Lista delle organizzazioni:</head>   
+
+                    <org xml:id="Biblioteca_S">
+                        <orgName>Biblioteca Scientifica Internazionale</orgName>
+                        <desc>
+                            <ref target="https://air.unimi.it/handle/2434/927027">Scopri di più</ref>
+                        </desc>
+                    </org>
+
+                    <org xml:id="OrdineMauriziano">
+                        <orgName>Ordine Mauriziano</orgName>
+                        <desc>
+                            <ref target="https://it.wikipedia.org/wiki/Ordine_dei_Santi_Maurizio_e_Lazzaro">Ordine dei Santi Maurizio e Lazzaro - scopri di più</ref>
+                        </desc>
+                    </org>
+
+                    <org xml:id="revue"> 
+                        <orgName>Revue Critique</orgName>
+                        <desc>
+                            <ref target="https://it.wikipedia.org/wiki/Critique">Scopri di più</ref>
+                        </desc>
+                    </org>
+                </listOrg>
+                <listPlace>
+                
+                    <head>Elenco dei luoghi:</head>
+                    
+                    <place xml:id="Isernia">
+                        <placeName>Isernia</placeName>
+                        <location>
+                            <region>Molise</region>
+                            <country>Italia</country>
+                        </location>
+                    </place>
+
+                    <place xml:id="Pisa">
+                        <placeName>Pisa</placeName>
+                        <location>
+                            <region>Toscana</region>
+                            <country>Italia</country>
+                        </location>
+                    </place>
+                    
+                    <place xml:id="Campobasso">
+                        <placeName>Campobasso</placeName>
+                        <location>  
+                            <region>Molise</region>
+                            <country>Italia</country>
+                        </location>
+                    </place>
+
+                    <place xml:id="PontidellaValle">
+                        <placeName>Ponti della Valle</placeName>
+                        <location>
+                            <settlement>Caserta</settlement>
+                            <region>Campania</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="Vaticano">
+                        <placeName>Città del Vaticano</placeName>
+                    </place>
+
+                    <place xml:id="matese">
+                        <placeName>Matese</placeName>
+                        <location>
+                            <region>Molise/Campania</region>
+                            <country>Italia</country>
+                        </location>
+                    </place>
+                    
+                    <place xml:id="montpellier">
+                        <placeName>Montpellier</placeName>
+                        <location>
+                            <country>Francia</country>
+                        </location>
+                    </place>
+
+                    <place xml:id="It">
+                        <placeName>Italia</placeName>
+                    </place>
+
+                    <place xml:id="fr">
+                        <placeName>Francia</placeName>
+                    </place>
+
+                    <place xml:id="lucca">
+                        <placeName>Lucca</placeName>
+                        <location>
+                            <region>Toscana</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="sanminiato">
+                        <placeName>San Miniato</placeName>
+                        <location>
+                            <region>Toscana</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="Prato">
+                        <placeName>Prato</placeName>
+                        <location>
+                            <region>Toscana</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="Arezzo">
+                        <placeName>Arezzo</placeName>
+                        <location>
+                            <region>Toscana</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="Firenze">
+                        <placeName>Firenze</placeName>
+                        <location>
+                            <region>Toscana</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="Provenza">
+                        <placeName>Provenza</placeName>
+                        <location>
+                            <country>Francia</country>
+                        </location>
+                    </place>
+
+                    <place xml:id="germania">
+                        <placeName>Germania</placeName>
+                        <bloc>Europa</bloc> 
+                    </place>
+
+                    <place xml:id="venezia">
+                        <placeName>Venezia</placeName>
+                        <location>
+                            <region>Veneto</region>
+                        </location>
+                    </place>
+
+                    <place xml:id="padova">
+                        <placeName>Padova</placeName>
+                        <location>
+                            <region>Veneto</region>
+                        </location>
+                    </place> 
+
+                    <place xml:id="chioggia">
+                        <placeName>Chioggia</placeName>
+                        <location>
+                            <region>Veneto</region>
+                        </location>
+                    </place> 
+
+                    <place xml:id="dalmazia">
+                        <placeName>Dalmazia</placeName>
+                    </place>
+
+                    <place xml:id="piazzasanmarco">
+                        <placeName>Piazza San Marco</placeName>
+                        <location>
+                            <settlement>Venezia</settlement>
+                        </location>
+                    </place>
+
+                    <place xml:id="Breslau">
+                        <placeName>Breslau</placeName> 
+                        <location>
+                            <country>Polonia</country>
+                        </location> 
+                    </place>
+
+                    <place xml:id="Slesia">
+                        <placeName>Slesia</placeName>
+                        <location>
+                            <bloc>Europa Centrale</bloc>
+                        </location>
+                    </place>
+
+                    <place xml:id="Strasburgo">
+                        <placeName>Strasburgo</placeName>
+                        <location>
+                            <country>Francia</country>
+                        </location>
+                    </place>
+
+                </listPlace>
+
+                <listBibl>
+                    <head>Bibliografia citata:</head>
+
+                    <bibl xml:id="Fiore">
+                        <title>Il Fiore</title>
+                        <author>
+                            <persName>
+                                <surname>Durante</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="RomandelaRose">
+                        <title>Roman de la Rose</title>
+                        <author>
+                            <persName>
+                                <forename>Guillaume</forename>
+                                <nameLink>de</nameLink> 
+                                <surname>Lorris</surname> 
+                                e 
+                                <forename>Jean</forename> 
+                                <nameLink>de</nameLink> 
+                                <surname>Meung</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="GiornaleFilologia">
+                        <title>Giornale di Filologia romanza</title>
+                        <author> 
+                            <persName> 
+                                <forename>Ernesto</forename>
+                                <surname>Monaci</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <biblStruct xml:id="Tesoretto">
+                        <monogr>
+                            <author>
+                                <persName>
+                                    <forename>Brunetto</forename>
+                                    <surname>Latini</surname>
+                                </persName>    
+                            </author>
+                            <title level="u" rend="italic">Tesoretto</title>
+                            <imprint>
+                                <date notBefore="1260">dopo 1260</date>
+                            </imprint>
+                        </monogr>
+                    </biblStruct>    
+
+                    <bibl xml:id="Reggimento">
+                        <title>Reggimento e costumi di donna</title>
+                        <author>
+                            <persName>
+                                <forename>Francesco</forename> 
+                                <nameLink>da</nameLink> 
+                                <surname>Barberino</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <biblStruct xml:id="opere_LeonardoPisano">
+                        <monogr>
+                            <editor>
+                                <persName ref="#Boncompagni">
+                                    <forename>Baldassarre</forename> 
+                                    <surname>Boncompagni</surname>
+                                </persName>
+                            </editor>
+                            <author>
+                                <persName>
+                                    <forename>Leonardo</forename>
+                                    <surname>Pisano</surname>
+                                </persName>
+                            </author> 
+                            <title level="m" rend="italic">Intorno ad alcune opere di Leonardo Pisano...</title>
+                            <imprint>
+                                <pubPlace>Roma</pubPlace> 
+                                <publisher>tip. delle Belle Arti</publisher> 
+                                <date>1854</date>
+                            </imprint> 
+                            <biblScope unit="pages" from="394" to="395">394, 395.</biblScope> 
+                        </monogr>    
+                    </biblStruct>
+
+                    <biblStruct xml:id="VulcaniFuchs"> 
+                        <monogr> 
+                            <author>
+                                <persName ref="#CarloFuchs">
+                                    <forename>Carlo</forename>
+                                    <surname>Fuchs</surname>
+                                </persName>
+                            </author>
+                            <title level="m" rend="italics">Vulcani e Terremoti...</title>
+                            <imprint> 
+                                <pubPlace>Milano</pubPlace>
+                                <publisher>fratelli Dumolard</publisher>
+                                <date when="1881">1881</date> 
+                            </imprint>
+                        </monogr> 
+                    </biblStruct>
+                    
+                    <bibl xml:id="IstruzioniIssel">
+                        <title>Istruzioni scientifiche per i viaggiatori</title>
+                        <editor>
+                            <persName>
+                                <forename>Arturo </forename>
+                                <surname>Issel </surname>
+                            </persName> </editor>
+                    </bibl>
+
+                    <bibl xml:id="Venezia_conquiste_lista">
+                        <title>Venezia e le sue conquiste nel Medio Evo</title>
+                        <author>
+                            <persName>
+                                <forename>Eugenio </forename>
+                                <surname> Musatti </surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="romania"> 
+                        <title>Romania</title>
+                        <note>Rivista di filologia</note>
+                        <author>
+                            <persName>
+                                <forename>Paul</forename>
+                                <surname>Meyer</surname>
+                                et
+                                <forename>Gaston</forename>
+                                <surname>Paris</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="StoriaConsiglioX">
+                        <title>Storia del Consiglio dei X</title>
+                        <author>
+                            <persName>
+                                <surname>Macchi</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="StoriaGuerraSlesia">
+                        <title>Geschichte des ersten Schlesischen Krieges</title>
+                        <author>
+                            <persName>
+                                <forename>M.</forename> 
+                                <forename>C.</forename> 
+                                <surname>Grünhagen</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="grundriss">
+                        <title>Grundriss der deutschen Philologie</title>
+                        <author>
+                            <persName>
+                                <surname>Hoffman</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+
+                    <bibl xml:id="LettereJahn">
+                        <title>Lettere di Otto Jahn</title>
+                        <author>
+                            <persName>
+                                <forename>Otto</forename> 
+                                <surname>Jahn</surname>
+                            </persName>
+                        </author>
+                    </bibl>
+                </listBibl>
+
+                <listEvent>
+                    <head>Lista degli eventi:</head>
+
+                    <event xml:id="guerrachioggia" from="1378" to="1381">
+                        <label>guerra di Chioggia</label>
+                        <desc>La guerra di Chioggia fu un conflitto combattuto dalla Repubblica di Genova contro la Repubblica di Venezia tra il 1378 e il 1381</desc>
+                    </event>
+
+                    <event xml:id="congiurabaiamonte" from="1310" to="1310">
+                        <label>Congiura di Baiamonte</label>
+                        <desc> Nella storia veneziana la congiura del Tiepolo è una fallita congiura ordita nel 1310 contro il governo della Repubblica di Venezia e guidata dai patrizi Marco Querini, Bajamonte Tiepolo e Badoero Badoer. </desc>
+                    </event>
+
+                    <event xml:id="congiurafaliero" when="1355">
+                        <label>Congiura di Faliero</label>
+                        <desc>Fu un piano del doge veneziano Marin Faliero per rovesciare il governo aristocratico della Repubblica di Venezia e instaurare una signoria, un colpo di stato che fu scoperto e stroncato.</desc>
+                    </event>
+
+                    <event xml:id="funerali_V.E." when="1878">
+                        <label>Funerali del Re Vittorio Emanuele II</label>
+                    </event>
+
+                    <event xml:id="PrimaGuerraSlesia" from="1740" to="1742">
+                        <label>Prima guerra di Slesia</label>
+                    </event>
+
+                    <event xml:id="TrattatoKlein" when="1741">
+                        <label>Trattato di Klein-Schnellendorf</label>
+                        <desc> L'armistizio di Klein-Schnellendorf fu un accordo segreto siglato con la mediazione inglese tra la Prussia e l'Austria il 9 ottobre 1741, durante la Prima Guerra di Slesia.</desc>
+                    </event>
+
+                </listEvent>
+
+            </div>      
+        </back>            
+    </text>
+</TEI>                    
